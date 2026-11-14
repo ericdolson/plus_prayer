@@ -1270,6 +1270,63 @@
         "note": "Added directly by Eric 2026-11-11 — manual addition, not sourced from a social 🙏 comment."
       }
     ],
-    "75": []
+    "75": [
+      {
+        "platform": "facebook",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-11-14T03:59:31Z",
+        "comment_url": "https://www.facebook.com/reel/1669940101439167/?comment_id=122142850706983291_1847514079927215",
+        "note": "Added by Eric 2026-11-14 — GIF-only comment (no 🙏 text) on the List 74 Facebook post; standing exception."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-11-14T18:05:31Z",
+        "comment_url": null,
+        "note": "Diana Irving's son (surname not given). Carried alongside her per standing exception, 2026-11-14."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-11-14T18:05:31Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-14 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-11-14T18:05:31Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-14 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2026-11-14T18:05:31Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-14 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-11-14T18:05:31Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-14 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-11-14T18:05:31Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-14 — manual addition, not sourced from a social 🙏 comment."
+      }
+    ]
   }
 }
