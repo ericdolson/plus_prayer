@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-11-12T00:31:42Z",
+  "last_aggregated_at": "2026-11-14T18:05:31Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -249,7 +249,10 @@
     "youtube:CLS5pSzwfLw": 2,
     "facebook:1033072079891934_122142573170983291": 3,
     "instagram:18022960544955420": 2,
-    "youtube:nUJaafqW98o": 2
+    "youtube:nUJaafqW98o": 2,
+    "instagram:17919811695465354": 2,
+    "facebook:1033072079891934_122142850706983291": 3,
+    "youtube:OlYA8Osduto": 2
   },
   "pending": {
     "7": [],
@@ -1266,6 +1269,7 @@
         "comment_url": null,
         "note": "Added directly by Eric 2026-11-11 — manual addition, not sourced from a social 🙏 comment."
       }
-    ]
+    ],
+    "75": []
   }
 }

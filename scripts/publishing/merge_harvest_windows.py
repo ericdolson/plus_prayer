@@ -2,8 +2,9 @@
 """Merge the overlapping enumeration windows from a harvest-comments run.
 
 The Zernio MCP auto-saves large `comments_list_inbox_comments` responses to disk as
-`{"result": "<python dict repr>"}` — single quotes, True/False/None — so the payload
-is parsed with ast.literal_eval, not json.loads. That is why this is Python.
+`{"result": "<payload string>"}`. The payload is JSON now (2026-11-14); older runs
+saved a python dict repr (single quotes, True/False/None), so ast.literal_eval is
+kept as the fallback.
 
 Usage:
     merge_harvest_windows.py WINDOW_A WINDOW_B [WINDOW_C ...] --out DIR
@@ -25,7 +26,15 @@ DEFAULT_PARTICIPANTS = os.path.join(REPO, "publishing", "participants.json")
 
 def load_window(path):
     raw = json.load(open(path))["result"]
-    return ast.literal_eval(raw)
+    try:
+        w = json.loads(raw)          # current Zernio payload: real JSON
+    except json.JSONDecodeError:
+        w = ast.literal_eval(raw)    # older payloads: python dict repr
+    # the final page can come back with an empty `pagination: {}` — no hasMore,
+    # no cursor. Treat "no nextCursor" as the tail only when hasMore is absent.
+    pg = w.setdefault("pagination", {})
+    pg.setdefault("hasMore", bool(pg.get("nextCursor")))
+    return w
 
 
 def key(post):
