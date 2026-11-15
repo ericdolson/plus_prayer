@@ -1410,6 +1410,22 @@
         "at": "2026-11-15T18:54:54Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-11-15 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-11-15T00:35:41Z",
+        "comment_url": "https://www.facebook.com/reel/1454202600221324/?comment_id=122142922196983291_2070915140257171",
+        "note": "Added by Eric 2026-11-15 — GIF-only comment on the List 75 Facebook post (plus a text thank-you on List 74, no 🙏); standing exception."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-11-15T18:54:54Z",
+        "comment_url": null,
+        "note": "Diana Irving's son (surname not given). Carried alongside her per standing exception, 2026-11-15."
       }
     ]
   }
