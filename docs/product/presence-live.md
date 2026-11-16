@@ -1,6 +1,6 @@
 # Presence & Live Counts
 
-_Last updated: 2026-10-17_
+_Last updated: 2026-11-15_
 
 ## DECIDED
 - **Live state lives on Realtime Database, not SQL Connect.** RTDB is
@@ -37,6 +37,29 @@ _Last updated: 2026-10-17_
   update rate). Revisit cadence at scale.
 - Display ladder: prayingNow ≥ 10 → live; else prayedLastHour ≥ 10 → last hour;
   else prayedToday ≥ 10 → today; else hide the line.
+
+## PROPOSED (2026-11-15): batch with a named Cloud Task (from Plank Hero)
+Plank Hero built the same throttled counter a better way; consider switching.
+Today's publisher throttles on the leading edge (publish, then skip changes for
+5 s), so a change inside that gap waits for the 1-minute reconcile: up to ~60 s
+stale. And `updatedAt` changes on every publish, so every publish is pushed to
+every client even when the numbers didn't change.
+- **Pattern:** each presence write asks for ONE recount at the end of its 5 s
+  window: a Cloud Task (`onTaskDispatched`) whose name is the window
+  (`recount-<hash>-<floor(now/5000)>`), scheduled at window end + 1 s. Later
+  asks in the same window are refused as duplicates (409, ignored). The task
+  reads `/presence` fresh, so every change is counted within ~5 s, never 60.
+- **Safe by construction:** the asking trigger runs after the write is saved,
+  and a task never runs before its window ends, so a refused duplicate is
+  always covered. The trigger has `retry: true`; the queue retries the task and
+  runs one at a time (`maxConcurrentDispatches: 1`), so an older read never
+  overwrites a newer one.
+- **Write only what changed** (no `updatedAt`), so unchanged numbers cost no
+  fan-out. The 1-minute reconcile can drop to a 10-minute backstop that just
+  asks for a recount through the same queue.
+- **Cost:** about $0 when quiet and $0 to $2 a month even if it recounted every
+  5 s all month, against $7 to $58 for an always-on loop.
+- Reference: Plank Hero `backend/functions/src/presence.ts` and `index.ts`.
 
 ## DEFERRED
 - Presence inside private groups (would show WHO, since groups are non-anonymous).
