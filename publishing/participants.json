@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-11-15T18:54:54Z",
+  "last_aggregated_at": "2026-11-16T23:32:34Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -255,7 +255,10 @@
     "youtube:OlYA8Osduto": 2,
     "instagram:18646284847033003": 2,
     "facebook:1033072079891934_122142922196983291": 3,
-    "youtube:fvxB90fOvPk": 3
+    "youtube:fvxB90fOvPk": 4,
+    "instagram:17946189840091054": 2,
+    "facebook:1033072079891934_122143022882983291": 3,
+    "youtube:rXns3dpAYa0": 6
   },
   "pending": {
     "7": [],
@@ -1426,6 +1429,87 @@
         "at": "2026-11-15T18:54:54Z",
         "comment_url": null,
         "note": "Diana Irving's son (surname not given). Carried alongside her per standing exception, 2026-11-15."
+      }
+    ],
+    "77": [
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-11-15T21:51:43Z",
+        "comment_url": "https://www.youtube.com/watch?v=rXns3dpAYa0&lc=UgxVWgwoOV1KEBm13gp4AaABAg"
+      },
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-11-16T23:32:34Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-16 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-11-16T23:32:34Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-16 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2026-11-16T23:32:34Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-16 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2026-11-16T23:32:34Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-16 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2026-11-16T23:32:34Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-16 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2026-11-16T23:32:34Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-16 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-11-16T23:32:34Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-16 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-11-16T23:32:34Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-16 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2026-11-16T23:32:34Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-16 — manual addition, not sourced from a social 🙏 comment."
       }
     ]
   }
