@@ -19,23 +19,58 @@
         "platforms": {
           "youtube": {
             "post_id": "6afba789be75cbfa76eba734",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "MU_fgMFleFM",
+            "platform_post_url": "https://www.youtube.com/watch?v=MU_fgMFleFM"
           },
           "facebook": {
             "post_id": "6afba78bbe75cbfa76eba73a",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "1847544793052080",
+            "platform_post_url": "https://www.facebook.com/watch/?v=1847544793052080"
           },
           "instagram": {
             "post_id": "6afba78f2609abf1ed26d743",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "17937735534408204",
+            "platform_post_url": "https://www.instagram.com/reel/Df0tXZ1Ekrj/"
           },
           "threads": {
             "post_id": "6afba792a9d34d39190eba4a",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18106095413337140",
+            "platform_post_url": "https://www.threads.com/@plusprayer/post/Df0tdsbPsYJ"
           },
           "tiktok": {
             "post_id": "6afba79570e4d3ff8f0ac8f3",
-            "status": "scheduled"
+            "status": "unconfirmed",
+            "platform_publish_handle": "v_pub_url~v2-1.7708939932793849886"
+          }
+        },
+        "comments": {
+          "youtube": {
+            "mechanic_id": "UgxiKjZajHr4WOTrgL94AaABAg",
+            "mechanic_at": "2026-11-17T01:08:32Z",
+            "prayer_id": "UgxbV-LCuHzgyrGKHUl4AaABAg",
+            "prayer_at": "2026-11-17T01:08:32Z",
+            "closeout": "pending",
+            "retired_id": null
+          },
+          "facebook": {
+            "mechanic_id": "122143133144983291_1095296673505053",
+            "mechanic_at": "2026-11-17T01:08:32Z",
+            "prayer_id": "122143133144983291_29785999287659113",
+            "prayer_at": "2026-11-17T01:08:32Z",
+            "closeout": "pending",
+            "retired_id": null
+          },
+          "instagram": {
+            "mechanic_id": "17871691767661599",
+            "mechanic_at": "2026-11-17T01:08:32Z",
+            "prayer_id": "18094831799677083",
+            "prayer_at": "2026-11-17T01:08:32Z",
+            "closeout": "pending",
+            "retired_id": null
           }
         }
       }
@@ -89,24 +124,24 @@
             "mechanic_at": "2026-11-15T21:01:15Z",
             "prayer_id": "UgzzzN8FU4XZU5WtGqx4AaABAg",
             "prayer_at": "2026-11-15T21:01:15Z",
-            "closeout": "pending",
-            "retired_id": null
+            "closeout": "done",
+            "retired_id": "UgwQGWoBaqtK1wuoA7F4AaABAg"
           },
           "facebook": {
             "mechanic_id": "122143022882983291_1447932907305436",
             "mechanic_at": "2026-11-15T21:01:15Z",
             "prayer_id": "122143022882983291_1491818082868023",
             "prayer_at": "2026-11-15T21:01:15Z",
-            "closeout": "pending",
-            "retired_id": null
+            "closeout": "done",
+            "retired_id": "122143022882983291_3036254410062004"
           },
           "instagram": {
             "mechanic_id": "18040620428906277",
             "mechanic_at": "2026-11-15T21:01:15Z",
             "prayer_id": "17953322166055044",
             "prayer_at": "2026-11-15T21:01:15Z",
-            "closeout": "pending",
-            "retired_id": null
+            "closeout": "done",
+            "retired_id": "17894252853653827"
           }
         }
       }
