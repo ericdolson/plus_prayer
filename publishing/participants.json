@@ -1531,6 +1531,79 @@
         "note": "Diana Irving's son (surname not given). Carried alongside her per standing exception, 2026-11-16."
       }
     ],
-    "78": []
+    "78": [
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-11-18T18:22:21Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-18 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-11-18T18:22:21Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-18 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-11-18T18:22:21Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-18 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-11-18T18:22:21Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-18 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2026-11-18T18:22:21Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-18 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2026-11-18T18:22:21Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-18 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2026-11-18T18:22:21Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-18 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-11-18T18:22:21Z",
+        "comment_url": null,
+        "note": "Added by Eric 2026-11-18 — standing exception; no new comment this cycle."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-11-18T18:22:21Z",
+        "comment_url": null,
+        "note": "Diana Irving's son (surname not given). Carried alongside her per standing exception, 2026-11-18."
+      }
+    ]
   }
 }
