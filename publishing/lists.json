@@ -43,8 +43,11 @@
           },
           "tiktok": {
             "post_id": "6afba79570e4d3ff8f0ac8f3",
-            "status": "unconfirmed",
-            "platform_publish_handle": "v_pub_url~v2-1.7708939932793849886"
+            "status": "published",
+            "platform_publish_handle": "v_pub_url~v2-1.7708939932793849886",
+            "platform_post_id": "7708940074582330654",
+            "platform_post_url": "https://www.tiktok.com/@plusprayer/video/7708940074582330654",
+            "confirmed_at": "2026-11-18T18:22:21Z"
           }
         },
         "comments": {
