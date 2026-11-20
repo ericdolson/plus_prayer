@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-11-18T18:22:21Z",
+  "last_aggregated_at": "2026-11-20T21:26:34Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -261,7 +261,10 @@
     "youtube:rXns3dpAYa0": 6,
     "facebook:1033072079891934_122143133144983291": 2,
     "instagram:17937735534408204": 2,
-    "youtube:MU_fgMFleFM": 2
+    "youtube:MU_fgMFleFM": 3,
+    "instagram:17916605709283785": 2,
+    "facebook:1033072079891934_122143375886983291": 5,
+    "youtube:5g5-5d5a6cM": 3
   },
   "pending": {
     "7": [],
@@ -1603,6 +1606,22 @@
         "at": "2026-11-18T18:22:21Z",
         "comment_url": null,
         "note": "Diana Irving's son (surname not given). Carried alongside her per standing exception, 2026-11-18."
+      }
+    ],
+    "79": [
+      {
+        "platform": "facebook",
+        "handle": "Lenore Brooks",
+        "id": "28810110082022913",
+        "at": "2026-11-19T07:05:23Z",
+        "comment_url": "https://www.facebook.com/reel/1709419567200948/?comment_id=122143375886983291_1828755841654099"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-11-19T21:49:44Z",
+        "comment_url": "https://www.youtube.com/watch?v=5g5-5d5a6cM&lc=Ugx3Khml9b70hgHuSpp4AaABAg"
       }
     ]
   }
