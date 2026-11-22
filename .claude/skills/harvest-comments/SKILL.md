@@ -140,10 +140,37 @@ list **N** in `publishing/participants.json`.
      (Skipping this on unfetched posts would make brand-only count changes re-trigger
      a fetch forever.)
    - Advance `last_aggregated_at` to the harvest time (now, UTC).
-   - Write and commit.
-7. Report the count of new participants (often 0 so far) and who they are, plus how
-   many posts were deep-fetched vs skipped (so the speedup is visible).
-8. **Confirm yesterday's TikTok and put its link on the website.** For every list
+   - Write it (commit happens in step 7, together with `lists.json`).
+7. **Create list N's entry in `publishing/lists.json`** so Eric doesn't have to paste
+   the template by hand. Copy the top-level `template` object verbatim into `lists`
+   under the key `"N"` (a string), placed **first** in `lists` so the newest stays at
+   the top. Don't fill anything in and don't add `date` or `published` — Eric fills
+   `soul_count`, `notes`, `video_url`, `thumbnail_url` before publish, and
+   `publish-list` writes the rest.
+   - If `lists["N"]` already exists, leave it untouched (never overwrite Eric's prep)
+     and say so in the report.
+   - The file round-trips cleanly through `json.dumps(indent=2, ensure_ascii=False)`
+     plus a trailing newline, so do it with a script rather than a hand edit:
+     ```
+     python3 - N <<'EOF'
+     import json, sys, copy
+     n, p = sys.argv[1], 'publishing/lists.json'
+     d = json.load(open(p))
+     if n in d['lists']:
+         print(f'lists["{n}"] already exists; left as is')
+     else:
+         d['lists'] = {n: copy.deepcopy(d['template']), **d['lists']}
+         open(p, 'w').write(json.dumps(d, indent=2, ensure_ascii=False) + '\n')
+         print(f'created lists["{n}"] from template')
+     EOF
+     ```
+   - Commit `participants.json` and `lists.json` together (e.g. `List N: harvest
+     comments, add lists.json entry`). If step 9's TikTok confirmation also edits
+     `lists.json`, that goes in its own later commit.
+8. Report the count of new participants (often 0 so far) and who they are, plus how
+   many posts were deep-fetched vs skipped (so the speedup is visible), and whether
+   `lists["N"]` was created or already existed.
+9. **Confirm yesterday's TikTok and put its link on the website.** For every list
    whose `published.platforms.tiktok.status` is `unconfirmed`, resolve it with
    `analytics_get_analytics` exactly as `publish-list` describes ("A TikTok `success`
    is not proof of publication"): on a match write `status: "published"`,

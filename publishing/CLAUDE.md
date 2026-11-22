@@ -26,10 +26,12 @@ Export `list_N.mp4` from Premiere. Upload to Firebase Storage via the Firebase
 Console or CLI. The Console shows the download URL immediately after upload —
 copy it.
 
-**2. Add the entry to `lists.json`**
+**2. Fill in the entry in `lists.json`**
 
-Copy the top-level `template` object and paste it into `"lists"` under the next
-list number as a string key (e.g. `"3"`), keeping the newest near the top. Fill in:
+The `harvest-comments` skill creates the entry for you: when it harvests for list N
+it copies the top-level `template` into `"lists"` under `"N"` (string key, placed at
+the top). If you're prepping without a harvest, copy the template in by hand the
+same way. Fill in:
 - `video_url` — paste the URL copied from Firebase Console (the full URL
   including `?alt=media&token=...`); this is also the URL passed to Zernio
 - `thumbnail_url` (optional) — public URL of the day's cover still (1080×1920
