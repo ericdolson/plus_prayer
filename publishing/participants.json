@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-11-21T19:29:36Z",
+  "last_aggregated_at": "2026-11-22T18:46:50Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -267,7 +267,10 @@
     "youtube:5g5-5d5a6cM": 4,
     "instagram:17920829646539826": 2,
     "facebook:1033072079891934_122143679804983291": 2,
-    "youtube:M552UPzwPh0": 4
+    "youtube:M552UPzwPh0": 8,
+    "facebook:1033072079891934_122143783046983291": 5,
+    "instagram:18049976405829286": 2,
+    "youtube:kXQ7GdT-vIk": 3
   },
   "pending": {
     "7": [],
@@ -1818,6 +1821,29 @@
         "at": "2026-11-21T19:29:36Z",
         "comment_url": null,
         "note": "Diana Irving's son (surname not given). Carried alongside her per standing exception, 2026-11-21."
+      }
+    ],
+    "81": [
+      {
+        "platform": "facebook",
+        "handle": "Debbye Scroggins",
+        "id": "29777246755215461",
+        "at": "2026-11-22T08:06:39Z",
+        "comment_url": "https://www.facebook.com/reel/2232611344270152/?comment_id=122143783046983291_1177533994797142"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Kimberly Thrasher",
+        "id": "29838211999115694",
+        "at": "2026-11-22T08:01:26Z",
+        "comment_url": "https://www.facebook.com/reel/2232611344270152/?comment_id=122143783046983291_1855647659189004"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-11-22T07:22:45Z",
+        "comment_url": "https://www.youtube.com/watch?v=kXQ7GdT-vIk&lc=Ugx7LmqNNW6MMJ6IBbp4AaABAg"
       }
     ]
   }
