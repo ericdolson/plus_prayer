@@ -19,23 +19,32 @@
         "platforms": {
           "youtube": {
             "post_id": "6b0373ec6da78eaccc533efc",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "36lVzuVPLZY",
+            "platform_post_url": "https://www.youtube.com/watch?v=36lVzuVPLZY"
           },
           "facebook": {
             "post_id": "6b0373ef1c82770eeccb74a7",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "1152078443900120",
+            "platform_post_url": "https://www.facebook.com/watch/?v=1152078443900120"
           },
           "instagram": {
             "post_id": "6b0373f32703c29a5d646e6e",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18149818489582077",
+            "platform_post_url": "https://www.instagram.com/reel/DgD8LEmD83W/"
           },
           "threads": {
             "post_id": "6b0373f7e8562be364b3f547",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18192693820410921",
+            "platform_post_url": "https://www.threads.com/@plusprayer/post/DgD8UyoqSAQ"
           },
           "tiktok": {
             "post_id": "6b0373f9e8562be364b3f54d",
-            "status": "scheduled"
+            "status": "unconfirmed",
+            "note": "Zernio reports published 23:03:52Z with id 7711135147722149150; confirm via analytics on next harvest"
           }
         }
       }
