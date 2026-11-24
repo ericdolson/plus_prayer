@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-11-22T18:46:50Z",
+  "last_aggregated_at": "2026-11-24T16:25:17Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -270,7 +270,10 @@
     "youtube:M552UPzwPh0": 8,
     "facebook:1033072079891934_122143783046983291": 5,
     "instagram:18049976405829286": 2,
-    "youtube:kXQ7GdT-vIk": 3
+    "youtube:kXQ7GdT-vIk": 3,
+    "facebook:1033072079891934_122143859348983291": 8,
+    "instagram:18149818489582077": 2,
+    "youtube:36lVzuVPLZY": 3
   },
   "pending": {
     "7": [],
@@ -1940,6 +1943,50 @@
         "at": "2026-11-22T18:46:50Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-11-22 — manual addition, not sourced from a social 🙏 comment."
+      }
+    ],
+    "82": [
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-11-23T06:54:40Z",
+        "comment_url": "https://www.youtube.com/watch?v=36lVzuVPLZY&lc=Ugzn32W2SId7BnOYu2x4AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Barbara A Jewell",
+        "id": "29486400244313519",
+        "at": "2026-11-23T17:20:51Z",
+        "comment_url": "https://www.facebook.com/reel/1152078443900120/?comment_id=122143859348983291_1448208320819638"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Sharon Edwards",
+        "id": "28475176082157530",
+        "at": "2026-11-23T18:45:33Z",
+        "comment_url": "https://www.facebook.com/reel/1152078443900120/?comment_id=122143859348983291_1496379609221190"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Liezl Lotter",
+        "id": "29468496722783143",
+        "at": "2026-11-23T19:11:35Z",
+        "comment_url": "https://www.facebook.com/reel/1152078443900120/?comment_id=122143859348983291_1130084899891857"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Dawn Stephenson",
+        "id": "40608457022101116",
+        "at": "2026-11-23T19:26:03Z",
+        "comment_url": "https://www.facebook.com/reel/1152078443900120/?comment_id=122143859348983291_992105546828129"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Ann Gagnon Mantuano",
+        "id": "30322918253977899",
+        "at": "2026-11-23T22:16:11Z",
+        "comment_url": "https://www.facebook.com/reel/1152078443900120/?comment_id=122143859348983291_2111003012935672"
       }
     ]
   }
