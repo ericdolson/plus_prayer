@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-11-24T16:25:17Z",
+  "last_aggregated_at": "2026-11-25T18:57:32Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -273,7 +273,10 @@
     "youtube:kXQ7GdT-vIk": 3,
     "facebook:1033072079891934_122143859348983291": 8,
     "instagram:18149818489582077": 2,
-    "youtube:36lVzuVPLZY": 3
+    "youtube:36lVzuVPLZY": 3,
+    "instagram:18096189386193677": 3,
+    "facebook:1033072079891934_122144093504983291": 8,
+    "youtube:nl5dXI28RTw": 3
   },
   "pending": {
     "7": [],
@@ -2099,6 +2102,152 @@
         "at": "2026-11-24T16:25:17Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-11-24 — manual addition, not sourced from a social 🙏 comment."
+      }
+    ],
+    "83": [
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-11-24T19:28:46Z",
+        "comment_url": "https://www.youtube.com/watch?v=nl5dXI28RTw&lc=Ugy0BNXBPxUjz0NCDrV4AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Patricia Boss McGee",
+        "id": "30095531040136305",
+        "at": "2026-11-25T02:49:46Z",
+        "comment_url": "https://www.facebook.com/reel/1175540591600665/?comment_id=122144093504983291_2026538131376669"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Amber Leann",
+        "id": "29183860204586605",
+        "at": "2026-11-25T02:52:10Z",
+        "comment_url": "https://www.facebook.com/reel/1175540591600665/?comment_id=122144093504983291_1671919008015129"
+      },
+      {
+        "platform": "instagram",
+        "handle": "elizabethklarkin",
+        "id": "1687798842855135",
+        "at": "2026-11-25T04:09:54Z",
+        "comment_url": "https://www.instagram.com/reel/DgItDevoLJ9/"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Siobhán Sandlin",
+        "id": "40651641487782371",
+        "at": "2026-11-25T05:18:24Z",
+        "comment_url": "https://www.facebook.com/reel/1175540591600665/?comment_id=122144093504983291_1475642747877672"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Lorie Thelen Saito",
+        "id": "29405615639105833",
+        "at": "2026-11-25T06:11:26Z",
+        "comment_url": "https://www.facebook.com/reel/1175540591600665/?comment_id=122144093504983291_3653380074823868"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Viray Jeric",
+        "id": "28763635526642763",
+        "at": "2026-11-25T06:18:24Z",
+        "comment_url": "https://www.facebook.com/reel/1175540591600665/?comment_id=122144093504983291_1146694114764591"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Rose Reylado",
+        "id": "30085292337743939",
+        "at": "2026-11-25T08:36:04Z",
+        "comment_url": "https://www.facebook.com/reel/1175540591600665/?comment_id=122144093504983291_1141379038436575"
+      },
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Jared Walsh",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karen Olson",
+        "id": null,
+        "at": "2026-11-25T18:57:32Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-25 — manual addition, not sourced from a social 🙏 comment."
       }
     ]
   }
