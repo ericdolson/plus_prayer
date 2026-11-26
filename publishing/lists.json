@@ -19,23 +19,37 @@
         "platforms": {
           "youtube": {
             "post_id": "6b0881df05057f41d9779b60",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "7ExLbwlfvX8",
+            "platform_post_url": "https://www.youtube.com/watch?v=7ExLbwlfvX8",
+            "published_at": "2026-11-26T19:03:00Z"
           },
           "facebook": {
             "post_id": "6b0881e78ed5bfe7fb13dbc7",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "935575406188803",
+            "platform_post_url": "https://www.facebook.com/watch/?v=935575406188803",
+            "published_at": "2026-11-26T19:03:51Z"
           },
           "instagram": {
             "post_id": "6b0881ec086bd3ed908bda17",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18199516693348612",
+            "platform_post_url": "https://www.instagram.com/reel/DgN0AFVo7Ja/",
+            "published_at": "2026-11-26T19:04:53Z"
           },
           "threads": {
             "post_id": "6b0881ef93904aaf4acaf331",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18141405811647748",
+            "platform_post_url": "https://www.threads.com/@plusprayer/post/DgN0IAWBE12",
+            "published_at": "2026-11-26T19:05:25Z"
           },
           "tiktok": {
             "post_id": "6b0881f2f3582048c88c818a",
-            "status": "scheduled"
+            "status": "unconfirmed",
+            "platform_publish_handle": "v_pub_url~v2-1.7712557824446744606",
+            "note": "Log success 2026-11-26T19:04:03Z with publish handle only; confirm via analytics on next harvest."
           }
         }
       }
