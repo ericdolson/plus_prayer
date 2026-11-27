@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-11-26T16:20:21Z",
+  "last_aggregated_at": "2026-11-27T17:58:02Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -278,8 +278,11 @@
     "facebook:1033072079891934_122144093504983291": 11,
     "youtube:nl5dXI28RTw": 5,
     "instagram:17992455498085113": 2,
-    "facebook:1033072079891934_122144206940983291": 16,
-    "youtube:eTnkQzwZtJs": 3
+    "facebook:1033072079891934_122144206940983291": 17,
+    "youtube:eTnkQzwZtJs": 3,
+    "instagram:18199516693348612": 2,
+    "facebook:1033072079891934_122144312570983291": 3,
+    "youtube:7ExLbwlfvX8": 3
   },
   "pending": {
     "7": [],
@@ -2458,6 +2461,118 @@
         "at": "2026-11-26T03:41:16Z",
         "comment_url": "https://www.facebook.com/reel/1870695680850533/?comment_id=122144206940983291_1693197002467863",
         "note": "Added by Eric 2026-11-26 — comment \"🌈✝️💙\" (no 🙏) on the List 83 Facebook post; lenient small-pool exception."
+      }
+    ],
+    "85": [
+      {
+        "platform": "facebook",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added by Eric 2026-11-27 — standing exception; no comment found this harvest. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Diana Irving's son (surname not given). Carried alongside her per standing exception, 2026-11-27."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karla Olson",
+        "id": null,
+        "at": "2026-11-27T17:58:02Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-11-27 — manual addition, not sourced from a social 🙏 comment. Placed first at Eric's request."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Jennifer Rivera",
+        "id": "29304351439175248",
+        "at": "2026-11-26T22:24:36Z",
+        "comment_url": "https://www.facebook.com/reel/1870695680850533/?comment_id=122144206940983291_1017688627371182"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-11-26T20:41:11Z",
+        "comment_url": "https://www.youtube.com/watch?v=7ExLbwlfvX8&lc=Ugwh-tOTq8Dzhj4U6JN4AaABAg"
       }
     ]
   }
