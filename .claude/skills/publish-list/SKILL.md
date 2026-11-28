@@ -41,6 +41,37 @@ timer wakes Claude a few minutes later to run `finalize-comments` for list N.
     default exists to avoid.
 
 ## Steps
+0. **Upload the media** (skip only if `video_url` and `thumbnail_url` are both
+   already set). Do this before anything else — it takes ~1 min and must not eat
+   the scheduling lead.
+   - Source: `publishing/videos/publish/N.mp4` and `publishing/videos/publish/N_thumbnail.png`.
+     Both must exist, exactly named. Check them with `file`: the video must read
+     `ISO Media, MP4`, the thumbnail `PNG image data, 1080 x 1920`. If either is
+     missing, misnamed or the wrong type, STOP and tell Eric — do not publish
+     without a thumbnail.
+   - Destination: bucket `gs://plusprayer.firebasestorage.app`, path
+     `publishing_videos/N.mp4` and `publishing_videos/N_thumbnail.png` (Lists 1–~80
+     used `list_N…`; the current convention is the bare number).
+   - If an object already exists at either path, do NOT overwrite it. Compare md5
+     (`gcloud storage objects describe … --format="value(md5_hash)"` vs
+     `gcloud storage hash <file> --skip-crc32c --format="value(md5_hash)"`): a match
+     means reuse it and its existing token; a mismatch means STOP and ask Eric.
+   - The Firebase MCP has no upload tool; use `gcloud storage cp` (authed as Eric,
+     project `plusprayer`). Set a fresh download token so the Firebase URL works:
+     ```
+     TOKEN=$(uuidgen | tr A-Z a-z)
+     gcloud storage cp publishing/videos/publish/N.mp4 \
+       gs://plusprayer.firebasestorage.app/publishing_videos/N.mp4 \
+       --content-type=video/mp4 \
+       --custom-metadata=firebaseStorageDownloadTokens=$TOKEN
+     ```
+     (same for the thumbnail with `--content-type=image/png` and its own token).
+   - Verify: uploaded md5 equals the local md5, and `curl -sI` on each URL returns
+     `200` with the right content type.
+   - URL format (matches every earlier list):
+     `https://firebasestorage.googleapis.com/v0/b/plusprayer.firebasestorage.app/o/publishing_videos%2FN.mp4?alt=media&token=<TOKEN>`
+     and `…%2FN_thumbnail.png?alt=media&token=<TOKEN>`.
+   - Write both into `lists["N"].video_url` / `thumbnail_url` and continue.
 1. Read `publishing/lists.json`; get `lists["N"]`. If `published` is present and
    non-empty, STOP and report it's already published.
 2. Count line: `List N — {soul_count} souls[ & {intention_count} intentions]` —
