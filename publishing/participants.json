@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-11-28T19:00:32Z",
+  "last_aggregated_at": "2026-11-29T21:34:01Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -285,7 +285,10 @@
     "youtube:7ExLbwlfvX8": 3,
     "instagram:17889520269686445": 2,
     "facebook:1033072079891934_122144483402983291": 2,
-    "youtube:6MfOY93Aj6E": 3
+    "youtube:6MfOY93Aj6E": 3,
+    "instagram:17941405143126040": 2,
+    "facebook:1033072079891934_122144551112983291": 4,
+    "youtube:vy7Hca1IqPc": 3
   },
   "pending": {
     "7": [],
@@ -2673,6 +2676,22 @@
         "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
         "at": "2026-11-28T06:27:54Z",
         "comment_url": "https://www.youtube.com/watch?v=6MfOY93Aj6E&lc=Ugx8HXBLoEA9TcusYz94AaABAg"
+      }
+    ],
+    "87": [
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-11-28T20:59:34Z",
+        "comment_url": "https://www.youtube.com/watch?v=vy7Hca1IqPc&lc=UgwdIVeI8mHPvO5p7B94AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Ann Modina Arias",
+        "id": "29535587139404252",
+        "at": "2026-11-29T02:14:01Z",
+        "comment_url": "https://www.facebook.com/reel/1924715635560023/?comment_id=122144551112983291_4773209219574217"
       }
     ]
   }
