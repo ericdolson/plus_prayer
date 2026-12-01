@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-11-29T21:34:01Z",
+  "last_aggregated_at": "2026-12-01T23:51:17Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -288,7 +288,10 @@
     "youtube:6MfOY93Aj6E": 3,
     "instagram:17941405143126040": 2,
     "facebook:1033072079891934_122144551112983291": 4,
-    "youtube:vy7Hca1IqPc": 3
+    "youtube:vy7Hca1IqPc": 3,
+    "instagram:17971469745196454": 2,
+    "facebook:1033072079891934_122144658512983291": 4,
+    "youtube:8xpzbeH-VKs": 3
   },
   "pending": {
     "7": [],
@@ -2804,6 +2807,29 @@
         "id": "29535587139404252",
         "at": "2026-11-29T02:14:01Z",
         "comment_url": "https://www.facebook.com/reel/1924715635560023/?comment_id=122144551112983291_4773209219574217"
+      }
+    ],
+    "88": [
+      {
+        "platform": "facebook",
+        "handle": "Tia Loopy Louise",
+        "id": "40449955641286955",
+        "at": "2026-11-30T00:52:37Z",
+        "comment_url": "https://www.facebook.com/reel/1672805147921794/?comment_id=122144658512983291_1170860522115293"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Kenneth Ragar",
+        "id": "40187990894178861",
+        "at": "2026-11-30T01:14:21Z",
+        "comment_url": "https://www.facebook.com/reel/1672805147921794/?comment_id=122144658512983291_993913783341941"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-11-30T01:57:28Z",
+        "comment_url": "https://www.youtube.com/watch?v=8xpzbeH-VKs&lc=UgykyQipe9LHkUMA0BN4AaABAg"
       }
     ]
   }
