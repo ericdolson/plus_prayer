@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-01T23:51:17Z",
+  "last_aggregated_at": "2026-12-02T20:20:40Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -291,7 +291,10 @@
     "youtube:vy7Hca1IqPc": 3,
     "instagram:17971469745196454": 2,
     "facebook:1033072079891934_122144658512983291": 4,
-    "youtube:8xpzbeH-VKs": 3
+    "youtube:8xpzbeH-VKs": 3,
+    "instagram:17985616365134637": 2,
+    "facebook:1033072079891934_122144891378983291": 2,
+    "youtube:xd5-kA-U0dc": 3
   },
   "pending": {
     "7": [],
@@ -2942,6 +2945,127 @@
         "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
         "at": "2026-11-30T01:57:28Z",
         "comment_url": "https://www.youtube.com/watch?v=8xpzbeH-VKs&lc=UgykyQipe9LHkUMA0BN4AaABAg"
+      }
+    ],
+    "89": [
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Ben Kurth",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Kelly Kurth",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Sam Kurth",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment. Typed as \"Same Kurth\"; read as Sam."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karla Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karen Olson",
+        "id": null,
+        "at": "2026-12-02T20:20:40Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-02 — same manual additions as List 88, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-02T06:37:54Z",
+        "comment_url": "https://www.youtube.com/watch?v=xd5-kA-U0dc&lc=Ugzdk15N1CDljGgxY194AaABAg"
       }
     ]
   }
