@@ -98,10 +98,11 @@ timer wakes Claude a few minutes later to run `finalize-comments` for list N.
    | tiktok    | 69da47b17dea335c2bd846cf |
 
    Per-platform `platforms` entry:
-   - youtube: `platformSpecificData:{title:"List N — {count} souls", visibility:"public"}` (cover rides on the media item's `thumbnail`).
+   - youtube: `platformSpecificData:{title:"List N — {count} souls", visibility:"public"}` (cover rides on the media item's `thumbnail` — works on Shorts).
+   - facebook: cover also rides on the media item's `thumbnail`.
    - instagram: `platformSpecificData:{contentType:"reels", instagramThumbnail:<thumbnail_url>}`.
    - tiktok: **no cover** — do NOT pass `tiktok_settings.video_cover_image_url`.
-   - facebook / threads: `{platform, accountId}` only.
+   - facebook / threads: `{platform, accountId}` only (Threads ignores the thumbnail).
 5. Verify each create response: `scheduledFor` equals the target and `status` is
    `scheduled` (or `published` for immediate).
 6. Write `lists["N"].published`: `scheduled_for` (or `published_at`), `date`
@@ -113,9 +114,9 @@ timer wakes Claude a few minutes later to run `finalize-comments` for list N.
    - Launch `sleep 300` with Bash `run_in_background: true`. It is a bare timer —
      do NOT try to check post status from the shell (Zernio is MCP-only, there is no
      API key in the environment).
-   - Tell Eric in one line: all five scheduled for <time>, finalize-comments will
-     run itself at ~+5 min, and the YouTube Short thumbnail still needs a manual
-     Studio upload (the only manual step publishing owes).
+   - Tell Eric in one line: all five scheduled for <time>, and finalize-comments
+     will run itself at ~+5 min. Covers are automatic (YouTube, Facebook,
+     Instagram), so publishing owes no manual step.
    - End the turn. Do NOT print a post-publish checklist — `finalize-comments`
      produces the only list of things left to do by hand.
 
@@ -297,9 +298,9 @@ already marked `published`, so `posts_retry` refuses it ("Only works on posts wi
   so 2 min clears it comfortably; the lead exists for create-call slack, not for the
   scheduler.
 - **TikTok cover:** never set via Zernio (ffmpeg stitch times out and burns TikTok's
-  daily API quota). **YouTube thumbnail:** the video posts as a Short, so Zernio can't
-  set it — name it in the one-line report (step 7) as the one manual step publishing
-  still owes; nothing else surfaces it now that the checklist is gone.
-  **Instagram cover:** works via `instagramThumbnail`.
+  daily API quota). **YouTube and Facebook covers:** automatic from the media item's
+  `thumbnail` — Zernio applies custom thumbnails to Shorts (verified 2026-11-01), so
+  there is no Studio upload any more. **Instagram cover:** works via
+  `instagramThumbnail`.
 - **Site URLs:** after go-live, `posts_get_post` returns each `platformPostUrl` and the
   raw `platformPostId` if the user wants links for the website.

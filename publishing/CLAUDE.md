@@ -35,9 +35,9 @@ same way. Fill in:
 - `video_url` — paste the URL copied from Firebase Console (the full URL
   including `?alt=media&token=...`); this is also the URL passed to Zernio
 - `thumbnail_url` (optional) — public URL of the day's cover still (1080×1920
-  wax-color frame). Passed to Zernio to auto-set the **Instagram** cover; the TikTok
-  cover via Zernio is unreliable (set manually in-app), YouTube (Short) is set
-  manually in Studio, and Facebook/Threads ignore it.
+  wax-color frame). Passed to Zernio to auto-set the **YouTube**, **Facebook** and
+  **Instagram** covers; the TikTok cover via Zernio is unreliable (set manually
+  in-app, optional), and Threads ignores it.
 - `soul_count` — number of names on the printed list
 - `notes` (optional) — context Claude needs for captions
 
@@ -130,13 +130,13 @@ platforms scheduled correctly this way.
    DST-aware (e.g. 9am Mountain in July = 9am MDT = 15:00Z; January = 16:00Z).
 2. For each platform, call `posts_create_post` with `content` = that platform's
    caption, `scheduled_for` = the target UTC ISO, media via `media_items`, plus:
-   - **YouTube** — `platforms:[{platform:"youtube", accountId, platformSpecificData:{title, visibility:"public"}}]`; cover goes on the media item (`media_items:[{type:"video", url, thumbnail}]`). Shorts ignore custom thumbnails, so also set it manually in Studio.
+   - **YouTube** — `platforms:[{platform:"youtube", accountId, platformSpecificData:{title, visibility:"public"}}]`; cover goes on the media item (`media_items:[{type:"video", url, thumbnail}]`). This sets the Short's thumbnail too (no Studio step since 2026-11).
    - **Instagram** — `platforms:[{platform:"instagram", accountId, platformSpecificData:{contentType:"reels", instagramThumbnail:<thumbnail_url>}}]`.
    - **TikTok** — do NOT pass a cover. `tiktok_settings.video_cover_image_url` broke
      List 3 (Zernio's ffmpeg cover-stitch timed out, and that attempt burned TikTok's
      API quota for long enough to block same-hour retries). Post TikTok with **no
      cover** (reliable, like Lists 1–2); set the TikTok cover manually in-app if wanted.
-   - **Facebook / Threads** — `platforms:[{platform, accountId}]` (no cover via API).
+   - **Facebook / Threads** — `platforms:[{platform, accountId}]`. Facebook's cover rides on the media item's `thumbnail`; Threads ignores it.
 3. **Verify:** the create response returns the persisted post with `scheduledFor`
    and `status` — confirm `scheduledFor` equals the intended UTC and status is
    `scheduled` (spot-check with `posts_get` if unsure).
@@ -280,8 +280,8 @@ removes the Zernio record, the live posts still need to be findable.
   record of what happened.
 - The previous list's close-out comments stay valid — their copy points generically at
   "the newest list", so nothing needs redoing there.
-- **YouTube gets a new video id**, so its URL changes and the Short thumbnail must be
-  re-uploaded in Studio.
+- **YouTube gets a new video id**, so its URL changes (the thumbnail rides on the
+  new create call, so no Studio upload is needed).
 - TikTok will be its second publish that day; the quota error is likelier (it did NOT
   fire on List 38's repost, but plan for it).
 
@@ -299,26 +299,33 @@ browser but pinning is often app-only; Instagram pinning is app-only.
 
 ### Thumbnails / covers per platform
 
-Covers CAN be set through the MCP — use **`posts_create_post`** (not the simplified
-`posts_create`) for video posts, passing a public thumbnail URL (host the still on
-Firebase Storage like the videos). Fields:
+Covers are set through the MCP at schedule time by the standard
+**`posts_create_post`** flow, from the day's public thumbnail URL (hosted on
+Firebase Storage like the videos). Every create call passes it on the media item
+(`media_items:[{type:"video", url, thumbnail}]`); Instagram also takes it as a
+platform field. Per platform:
+- **YouTube (Short)** — automatic via the media item's `thumbnail`. Zernio's docs
+  confirm custom thumbnails on Shorts (verified by Zernio 2026-11-01, 1080×1920),
+  and our lists have been carrying the wax frame since without a Studio upload.
+  Requires a phone-verified channel; if YouTube ever refuses a thumbnail, Zernio
+  stops sending thumbnails on that channel for 7 days. Earlier notes calling this a
+  manual Studio step are superseded (2026-12-02).
+- **Facebook** — automatic via the media item's `thumbnail`; it has accepted the
+  cover from the start. Best-effort: if Facebook refuses or can't fetch the image
+  the Reel still publishes with an automatic cover and no warning. Post-hoc change:
+  `posts_update_post_metadata` with `platform:"facebook"` and `thumbnailUrl`.
+- **Instagram** — platform entry `platformSpecificData: { instagramThumbnail: <url> }`. Works (verified List 3).
 - **TikTok** — `tiktok_settings.video_cover_image_url` exists but is **UNRELIABLE**:
   on List 3 (2026-07-05) Zernio's ffmpeg cover-stitch timed out, and the failed
   attempt consumed TikTok's low API quota, blocking retries for a while (see
   "TikTok publish failures" above — the ceiling is short-window, not all day).
   **Do not set the TikTok cover via Zernio** — post without a cover (reliable) and
   set it manually in-app if wanted.
-- **Instagram** — platform entry `platformSpecificData: { instagramThumbnail: <url> }`. Works (verified List 3).
-- **YouTube** — `media_items: [{ type:'video', url:<video>, thumbnail:<url> }]`, or
-  `posts_update_post_metadata` `thumbnail_url` after publish. CAVEAT: Zernio custom
-  thumbnails are **regular videos only, NOT Shorts** — vertical short-form posts as
-  a Short, so set YouTube's thumbnail natively in Studio instead (see below).
-- **Facebook / Threads** — no reliable cover via API.
+- **Threads** — no cover picker; uses the opening frame.
 
-So only the **Instagram** cover can be safely automated at schedule time; the
-TikTok cover via Zernio is unreliable (set it manually in-app); YouTube stays a
-manual Studio step; Facebook/Threads use a default frame. Changing a cover never
-affects views or comments.
+So YouTube, Facebook and Instagram covers are all automatic; TikTok is optional and
+manual in-app; Threads uses the opening frame. Changing a cover never affects
+views or comments.
 
 **Selecting a cover frame is metadata only** — it does NOT insert the frame into
 the video or change playback, so there is no loop flash. This is completely
@@ -327,23 +334,11 @@ platforms — never do that). Since the ritual's opening shot is the same every
 day, use the **day's wax-color pour/stamp** as the distinctive cover frame; the
 7-day color rotation makes each day's thumbnail visually distinct automatically.
 
-- **YouTube (Short)** — browser: Studio → Content → the Short → pencil → Thumbnail → upload a still OR pick a different frame (2026 desktop feature). Mobile: pencil → frame scrubber. Custom upload 1080×1920, JPG/PNG. Requires phone verification / Advanced Features — same gate as pinning.
+Manual fallbacks (only if an automatic cover didn't take, or for TikTok):
+- **YouTube (Short)** — browser: Studio → Content → the Short → pencil → Thumbnail → upload a still OR pick a different frame. Mobile: pencil → frame scrubber. Custom upload 1080×1920, JPG/PNG.
 - **Instagram** (app) — the Reel → Edit → Edit Cover → drag the slider to the wax frame, or upload a still (1080×1920). Silent.
 - **TikTok** (app, within ~7 days) — the video → ⋯ → Edit post → Edit cover → slider to the wax frame or upload → Save. If unavailable, the only fix is delete + repost.
-- **Facebook** — a frame/thumbnail can be picked at POST time in Meta Business Suite, but Zernio cross-posts fall back to a default frame and post-hoc editing is usually unavailable. Assume FB won't carry the wax frame.
-- **Threads** — no cover picker; uses the opening frame. Can't set the wax frame.
-
-**Best practice:** export the day's wax-color still (1080×1920) once from Premiere
-and host it publicly. Pass its URL via `posts_create_post` to auto-set the TikTok
-and Instagram covers at schedule time; upload the same still to YouTube manually in
-Studio. Facebook and Threads will use a default/opening frame — keep the opening
-shot presentable so those still look fine.
-
-**Scheduling note:** the **Instagram** cover is set at schedule time by the
-standard `posts_create_post` flow (see the scheduling procedure above). Do NOT set
-the TikTok cover via Zernio — it broke List 3 (ffmpeg stitch timeout + burned the
-daily API quota); set it manually in-app. YouTube (Short) also needs a manual
-Studio upload.
+- **Threads** — no cover picker; keep the opening shot presentable.
 
 ### Firebase Storage — how the video URL works
 

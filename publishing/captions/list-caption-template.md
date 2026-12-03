@@ -62,8 +62,8 @@ entry.
 - Keep "the world plus prayer" un-commaed — don't over-wink at the pun.
 - Do not use "retired" for the ritual — lists are kept, not destroyed. ("Retired"
   is only for the close-out status copy.)
-- Covers: Instagram is auto-set via `posts_create_post`; TikTok and YouTube covers
-  are manual (see root CLAUDE.md — do NOT set the TikTok cover via Zernio).
+- Covers: YouTube, Facebook and Instagram are auto-set via `posts_create_post`;
+  TikTok's is manual (see publishing/CLAUDE.md — do NOT set the TikTok cover via Zernio).
 
 ## Worked examples
 
