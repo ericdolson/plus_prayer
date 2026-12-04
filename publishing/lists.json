@@ -19,23 +19,63 @@
         "platforms": {
           "youtube": {
             "post_id": "6b125f044c036b0804a0f814",
-            "status": "scheduled"
+            "status": "published",
+            "published_at": "2026-12-04T06:37:00Z",
+            "platform_post_id": "KsaMkCC33fc",
+            "platform_post_url": "https://www.youtube.com/watch?v=KsaMkCC33fc"
           },
           "facebook": {
             "post_id": "6b125f094c036b0804a0f82f",
-            "status": "scheduled"
+            "status": "published",
+            "published_at": "2026-12-04T06:38:01Z",
+            "platform_post_id": "4484242855223374",
+            "platform_post_url": "https://www.facebook.com/watch/?v=4484242855223374"
           },
           "instagram": {
             "post_id": "6b125f0d4c036b0804a0f853",
-            "status": "scheduled"
+            "status": "published",
+            "published_at": "2026-12-04T06:38:43Z",
+            "platform_post_id": "17923225098531492",
+            "platform_post_url": "https://www.instagram.com/reel/DghE_W5hV9w/"
           },
           "threads": {
             "post_id": "6b125f10a9da759aded56798",
-            "status": "scheduled"
+            "status": "published",
+            "published_at": "2026-12-04T06:39:22Z",
+            "platform_post_id": "18141019111711460",
+            "platform_post_url": "https://www.threads.com/@plusprayer/post/DghFGa9JIok"
           },
           "tiktok": {
             "post_id": "6b125f13a9da759aded5679e",
-            "status": "scheduled"
+            "status": "unconfirmed",
+            "platform_publish_handle": "v_pub_url~v2-1.7715333871948056606",
+            "note": "Zernio logged success 2026-12-04T06:37:51Z with a publish handle; confirm via analytics on the next harvest"
+          }
+        },
+        "comments": {
+          "youtube": {
+            "mechanic_id": "Ugymto7BhRPErFpOlZ94AaABAg",
+            "mechanic_at": "2026-12-04T06:41:05Z",
+            "closeout": "pending",
+            "retired_id": null,
+            "prayer_id": "Ugx3cqeFIxVKiBLG_5R4AaABAg",
+            "prayer_at": "2026-12-04T06:41:05Z"
+          },
+          "facebook": {
+            "mechanic_id": "122145090122983291_1132138062966490",
+            "mechanic_at": "2026-12-04T06:41:05Z",
+            "closeout": "pending",
+            "retired_id": null,
+            "prayer_id": "122145090122983291_2160430151236102",
+            "prayer_at": "2026-12-04T06:41:05Z"
+          },
+          "instagram": {
+            "mechanic_id": "18186542704435675",
+            "mechanic_at": "2026-12-04T06:41:05Z",
+            "closeout": "pending",
+            "retired_id": null,
+            "prayer_id": "18652839127051027",
+            "prayer_at": "2026-12-04T06:41:05Z"
           }
         }
       }
@@ -92,24 +132,24 @@
           "youtube": {
             "mechanic_id": "UgxWEpEGb4x48CJbrPF4AaABAg",
             "mechanic_at": "2026-12-02T22:03:30Z",
-            "closeout": "pending",
-            "retired_id": null,
+            "closeout": "done",
+            "retired_id": "UgyQQh9fNozcZ-lHL7N4AaABAg",
             "prayer_id": "UgwJvDA8J43mwK5MY7l4AaABAg",
             "prayer_at": "2026-12-02T22:03:30Z"
           },
           "facebook": {
             "mechanic_id": "122144960528983291_1532407682326771",
             "mechanic_at": "2026-12-02T22:03:30Z",
-            "closeout": "pending",
-            "retired_id": null,
+            "closeout": "done",
+            "retired_id": "122144960528983291_2581823858978327",
             "prayer_id": "122144960528983291_1418966900436205",
             "prayer_at": "2026-12-02T22:03:30Z"
           },
           "instagram": {
             "mechanic_id": "18091852538686615",
             "mechanic_at": "2026-12-02T22:03:30Z",
-            "closeout": "pending",
-            "retired_id": null,
+            "closeout": "done",
+            "retired_id": "17920476366554459",
             "prayer_id": "18179989804457886",
             "prayer_at": "2026-12-02T22:03:30Z"
           }
