@@ -55,10 +55,11 @@
           },
           "tiktok": {
             "post_id": "6b10943c66cdbc1c085d17f1",
-            "status": "unconfirmed",
+            "status": "published",
             "published_at": "2026-12-02T21:59:51Z",
             "platform_post_id": "7714829743043972365",
-            "note": "Zernio reports published with numeric id; confirm via analytics on next harvest."
+            "note": "Confirmed via analytics 2026-12-04 (latePostId match, numeric id, 22 views).",
+            "platform_post_url": "https://www.tiktok.com/@plusprayer/video/7714829743043972365"
           }
         },
         "comments": {
