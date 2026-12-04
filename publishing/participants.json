@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-04T05:09:20Z",
+  "last_aggregated_at": "2026-12-04T20:00:19Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -297,7 +297,10 @@
     "youtube:xd5-kA-U0dc": 3,
     "instagram:17922068640466413": 2,
     "facebook:1033072079891934_122144960528983291": 8,
-    "youtube:AYFVBrZQCm8": 3
+    "youtube:AYFVBrZQCm8": 4,
+    "instagram:17923225098531492": 2,
+    "facebook:1033072079891934_122145090122983291": 5,
+    "youtube:KsaMkCC33fc": 3
   },
   "pending": {
     "7": [],
@@ -3249,6 +3252,37 @@
         "id": "29659834243654261",
         "at": "2026-12-03T17:12:31Z",
         "comment_url": "https://www.facebook.com/reel/2230689394466488/?comment_id=122144960528983291_4721496231416402"
+      }
+    ],
+    "91": [
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-04T06:56:32Z",
+        "comment_url": "https://www.youtube.com/watch?v=KsaMkCC33fc&lc=UgxVy7_k86u5uzJ5qt94AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Heba Magdy Mahfouz",
+        "id": "40298130043165927",
+        "at": "2026-12-04T07:06:33Z",
+        "comment_url": "https://www.facebook.com/reel/4484242855223374/?comment_id=122145090122983291_1879215459949130",
+        "note": "GIF-only comment (no text); counted per the lenient rule — anyone who interacts."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Stevie Harshberger",
+        "id": "40977023365229233",
+        "at": "2026-12-04T13:03:50Z",
+        "comment_url": "https://www.facebook.com/reel/4484242855223374/?comment_id=122145090122983291_2159032604712465"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Ryan Insigne Azuro",
+        "id": "30026564887033039",
+        "at": "2026-12-04T13:37:31Z",
+        "comment_url": "https://www.facebook.com/reel/4484242855223374/?comment_id=122145090122983291_1184986207295070"
       }
     ]
   }
