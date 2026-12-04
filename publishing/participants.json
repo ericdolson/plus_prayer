@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-02T20:20:40Z",
+  "last_aggregated_at": "2026-12-04T05:09:20Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -294,7 +294,10 @@
     "youtube:8xpzbeH-VKs": 3,
     "instagram:17985616365134637": 2,
     "facebook:1033072079891934_122144891378983291": 2,
-    "youtube:xd5-kA-U0dc": 3
+    "youtube:xd5-kA-U0dc": 3,
+    "instagram:17922068640466413": 2,
+    "facebook:1033072079891934_122144960528983291": 8,
+    "youtube:AYFVBrZQCm8": 3
   },
   "pending": {
     "7": [],
@@ -3066,6 +3069,186 @@
         "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
         "at": "2026-12-02T06:37:54Z",
         "comment_url": "https://www.youtube.com/watch?v=xd5-kA-U0dc&lc=Ugzdk15N1CDljGgxY194AaABAg"
+      }
+    ],
+    "90": [
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Ben Kurth",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Kelly Kurth",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Sam Kurth",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment. Typed as \"Same Kurth\" on List 88; read as Sam."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karla Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karen Olson",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 — same manual additions as List 89, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-03 (standing Diana Irving exception). No comment from her found this harvest; carried at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-12-04T05:09:20Z",
+        "comment_url": null,
+        "note": "Diana Irving's son (surname not given). Carried alongside her per Eric 2026-12-03."
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-03T06:50:24Z",
+        "comment_url": "https://www.youtube.com/watch?v=AYFVBrZQCm8&lc=UgynNDhb480gqF6zf4t4AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Viray Jeric",
+        "id": "28763635526642763",
+        "at": "2026-12-03T12:01:11Z",
+        "comment_url": "https://www.facebook.com/reel/2230689394466488/?comment_id=122144960528983291_2205982397022005"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Heba Magdy Mahfouz",
+        "id": "40298130043165927",
+        "at": "2026-12-03T15:10:50Z",
+        "comment_url": "https://www.facebook.com/reel/2230689394466488/?comment_id=122144960528983291_1138408928807997"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Shawn Yauger",
+        "id": "28985739637794112",
+        "at": "2026-12-03T16:33:29Z",
+        "comment_url": "https://www.facebook.com/reel/2230689394466488/?comment_id=122144960528983291_1678362927163232"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Stevie Harshberger",
+        "id": "40977023365229233",
+        "at": "2026-12-03T16:36:47Z",
+        "comment_url": "https://www.facebook.com/reel/2230689394466488/?comment_id=122144960528983291_1815717396316721"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Cynthia Cateyes",
+        "id": "29291422207174857",
+        "at": "2026-12-03T16:41:02Z",
+        "comment_url": "https://www.facebook.com/reel/2230689394466488/?comment_id=122144960528983291_1623864529052711",
+        "note": "No 🙏 in the comment (a written prayer for the list); counted per Eric 2026-12-03 — positive comments without 🙏 count."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Kim Davies Palmer",
+        "id": "29659834243654261",
+        "at": "2026-12-03T17:12:31Z",
+        "comment_url": "https://www.facebook.com/reel/2230689394466488/?comment_id=122144960528983291_4721496231416402"
       }
     ]
   }
