@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-05T20:39:25Z",
+  "last_aggregated_at": "2026-12-07T03:37:59Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -303,7 +303,10 @@
     "youtube:KsaMkCC33fc": 3,
     "instagram:17891914689499803": 2,
     "facebook:1033072079891934_122145183266983291": 2,
-    "youtube:USLHXZjo5hg": 3
+    "youtube:USLHXZjo5hg": 3,
+    "instagram:18098790494158584": 2,
+    "facebook:1033072079891934_122145243980983291": 4,
+    "youtube:WhP5GLBOZd8": 3
   },
   "pending": {
     "7": [],
@@ -3559,6 +3562,157 @@
         "at": "2026-12-05T20:39:25Z",
         "comment_url": null,
         "note": "Diana Irving's son (surname not given). Carried alongside her per Eric 2026-12-05."
+      }
+    ],
+    "93": [
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-05T22:01:16Z",
+        "comment_url": "https://www.youtube.com/watch?v=WhP5GLBOZd8&lc=UgzDbwc_Jxx3cpjvGo14AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Trina Hoover",
+        "id": "29399933456339092",
+        "at": "2026-12-06T01:14:49Z",
+        "comment_url": "https://www.facebook.com/reel/1135649382799866/?comment_id=122145243980983291_1160057786618335"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Merari Jane Collantes",
+        "id": "40343239561986148",
+        "at": "2026-12-06T09:28:10Z",
+        "comment_url": "https://www.facebook.com/reel/1135649382799866/?comment_id=122145243980983291_1827543931809027"
+      },
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Ben Kurth",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Kelly Kurth",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Sam Kurth",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karla Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karen Olson",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 — standing manual additions (as Lists 90–92), not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-06 (standing Diana Irving exception); carried at Eric's request."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-12-07T03:37:59Z",
+        "comment_url": null,
+        "note": "Diana Irving's son (surname not given). Carried alongside her per Eric 2026-12-06."
       }
     ]
   }
