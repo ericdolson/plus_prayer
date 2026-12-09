@@ -151,6 +151,24 @@ The background timer's exit re-invokes you. On each wake, for list N:
    CMS, merges to main and publishes the site; TikTok's link follows on the next
    day's harvest. Put its one-line result in the report, above
    finalize-comments' checklist.
+6. **Then archive the media and clear it off this Mac**: run
+   `scripts/publishing/archive_media.sh N` (Bash, `timeout: 600000`; the raw upload
+   is ~400 MB). It does three things, in this order:
+   - deletes `publishing/videos/publish/N.mp4` and `N_thumbnail.png`, each only if
+     its md5 matches its copy in `publishing_videos/` (uploaded in step 0);
+   - uploads list N's raw files from `publishing/videos/raw/` (`N.mov`,
+     `N Audio Extracted.wav`, `N Audio Extracted.pkf`; the glob is `N.*` and `"N "*`,
+     so `9` never picks up `94`) to `gs://plusprayer.firebasestorage.app/raw_videos/`
+     under the same filename and with a download token, as earlier lists were. An
+     object that is already there is never overwritten: if its md5 matches it counts
+     as uploaded;
+   - deletes each raw file only once its uploaded md5 matches the local one.
+   Anything that doesn't verify is left on disk and the script prints `KEPT … —
+   <reason>` and exits non-zero. Put those lines in the report and tell Eric. Do not
+   retry with `rm` by hand. A failed platform doesn't block this step: a retry
+   or a manual post uses the Firebase `video_url`, not the local file. Report it
+   in one line, e.g. `Media archived: publish files removed, 3 raw files uploaded
+   to raw_videos/ and removed.`
 
 | wake | timer to arm | lands at    |
 |------|--------------|-------------|
