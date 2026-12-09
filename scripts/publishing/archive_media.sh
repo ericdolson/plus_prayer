@@ -12,6 +12,8 @@
 #    overwritten: a matching md5 counts as uploaded; a mismatch is an error.
 # 3. Delete each raw file ONLY after its uploaded md5 matches the local md5.
 #
+# RAW_ONLY=1 skips step 1 (for backfilling raw files of older lists).
+#
 # Exits non-zero if anything was kept back. Files that verified are still
 # deleted, and each kept file is named with the reason.
 set -uo pipefail
@@ -49,7 +51,7 @@ delete_if_matches() {
 }
 
 echo "== publish media for list $N"
-for name in "$N.mp4" "${N}_thumbnail.png"; do
+[[ "${RAW_ONLY:-}" == 1 ]] && echo "skipped (RAW_ONLY=1)" || for name in "$N.mp4" "${N}_thumbnail.png"; do
   f="$PUB/$name"
   if [[ -f "$f" ]]; then delete_if_matches "$f" "$BUCKET/publishing_videos/$name"
   else echo "absent $f (already removed?)"; fi
