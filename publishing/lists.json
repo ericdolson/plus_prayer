@@ -19,23 +19,36 @@
         "platforms": {
           "youtube": {
             "post_id": "6b18be148d689a2c862855e1",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "3TZ-Si0HhdA",
+            "platform_post_url": "https://www.youtube.com/watch?v=3TZ-Si0HhdA",
+            "published_at": "2026-12-09T02:36:00Z"
           },
           "facebook": {
             "post_id": "6b18be17e219ecc061776361",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "1492252463095267",
+            "platform_post_url": "https://www.facebook.com/watch/?v=1492252463095267",
+            "published_at": "2026-12-09T02:37:00Z"
           },
           "instagram": {
             "post_id": "6b18be1b0441000a6fcfc66b",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "17947713030091652",
+            "platform_post_url": "https://www.instagram.com/reel/DgthaVfNZjs/",
+            "published_at": "2026-12-09T02:38:05Z"
           },
           "threads": {
             "post_id": "6b18be1ee219ecc06177638f",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18135958891779698",
+            "platform_post_url": "https://www.threads.com/@plusprayer/post/DgthfZYgbOz",
+            "published_at": "2026-12-09T02:38:18Z"
           },
           "tiktok": {
             "post_id": "6b18be210441000a6fcfc6a1",
-            "status": "scheduled"
+            "status": "unconfirmed",
+            "note": "Zernio reports published 02:36:56Z with id 7717127701185826079; confirm via analytics on next harvest"
           }
         }
       }
