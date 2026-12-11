@@ -51,6 +51,32 @@
             "platform_publish_handle": "v_pub_url~v2-1.7717906254437353503",
             "note": "Zernio logged success 2026-12-11T04:58:50Z with a publish handle; confirm via analytics on the next harvest."
           }
+        },
+        "comments": {
+          "youtube": {
+            "mechanic_id": "UgwRrlyKV84ERjEk4bl4AaABAg",
+            "mechanic_at": "2026-12-11T05:05:00Z",
+            "closeout": "pending",
+            "retired_id": null,
+            "prayer_id": "UgwjeqwsHl0Lgwq6ATF4AaABAg",
+            "prayer_at": "2026-12-11T05:05:00Z"
+          },
+          "facebook": {
+            "mechanic_id": "122145831506983291_1840908897624071",
+            "mechanic_at": "2026-12-11T05:05:00Z",
+            "closeout": "pending",
+            "retired_id": null,
+            "prayer_id": "122145831506983291_1177869888542212",
+            "prayer_at": "2026-12-11T05:05:00Z"
+          },
+          "instagram": {
+            "mechanic_id": "18196415284405410",
+            "mechanic_at": "2026-12-11T05:05:00Z",
+            "closeout": "pending",
+            "retired_id": null,
+            "prayer_id": "18124050215071133",
+            "prayer_at": "2026-12-11T05:05:00Z"
+          }
         }
       }
     },
@@ -105,24 +131,24 @@
           "youtube": {
             "mechanic_id": "UgxOJrYt96exh1iUdbl4AaABAg",
             "mechanic_at": "2026-12-09T02:40:00Z",
-            "closeout": "pending",
-            "retired_id": null,
+            "closeout": "done",
+            "retired_id": "Ugx5bbgU7QWv05k-sR54AaABAg",
             "prayer_id": "Ugygml_xurvEp58pxNR4AaABAg",
             "prayer_at": "2026-12-09T02:40:00Z"
           },
           "facebook": {
             "mechanic_id": "122145624662983291_1530749455561520",
             "mechanic_at": "2026-12-09T02:40:00Z",
-            "closeout": "pending",
-            "retired_id": null,
+            "closeout": "done",
+            "retired_id": "122145624662983291_1076386758824859",
             "prayer_id": "122145624662983291_1757293545990028",
             "prayer_at": "2026-12-09T02:40:00Z"
           },
           "instagram": {
             "mechanic_id": "17943078939409164",
             "mechanic_at": "2026-12-09T02:40:00Z",
-            "closeout": "pending",
-            "retired_id": null,
+            "closeout": "done",
+            "retired_id": "18225516883352268",
             "prayer_id": "18152897515561848",
             "prayer_at": "2026-12-09T02:40:00Z"
           }
