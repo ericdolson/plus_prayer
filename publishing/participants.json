@@ -3929,6 +3929,22 @@
         "at": "2026-12-11T03:14:51Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-10 — standing manual additions, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-12-11T03:14:51Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-10 — Diana Irving exception (her Facebook comments come through empty); she and her son Steven are added each list."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-12-11T03:14:51Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-10 — Diana Irving exception (her Facebook comments come through empty); she and her son Steven are added each list."
       }
     ]
   }
