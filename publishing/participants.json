@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-11T03:14:51Z",
+  "last_aggregated_at": "2026-12-12T03:29:05Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -312,7 +312,10 @@
     "youtube:eBo2iH6Wb1A": 3,
     "instagram:17947713030091652": 2,
     "facebook:1033072079891934_122145624662983291": 2,
-    "youtube:3TZ-Si0HhdA": 3
+    "youtube:3TZ-Si0HhdA": 3,
+    "instagram:18151864831530805": 2,
+    "facebook:1033072079891934_122145831506983291": 6,
+    "youtube:8LLlmcAFqKc": 3
   },
   "pending": {
     "7": [],
@@ -3945,6 +3948,172 @@
         "at": "2026-12-11T03:14:51Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-10 — Diana Irving exception (her Facebook comments come through empty); she and her son Steven are added each list."
+      }
+    ],
+    "96": [
+      {
+        "platform": "facebook",
+        "handle": "Heba Magdy Mahfouz",
+        "id": "40298130043165927",
+        "at": "2026-12-11T06:06:23Z",
+        "comment_url": "https://www.facebook.com/reel/1020933344418758/?comment_id=122145831506983291_1851292372443455",
+        "note": "Comment text was \"Pray for me please\" (no 🙏 emoji); added under the lenient small-pool rule."
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-11T06:51:48Z",
+        "comment_url": "https://www.youtube.com/watch?v=8LLlmcAFqKc&lc=UgxzEkgue1bZcnBlqsF4AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Sharon Rice-Weber",
+        "id": "40362192750093502",
+        "at": "2026-12-11T07:49:13Z",
+        "comment_url": "https://www.facebook.com/reel/1020933344418758/?comment_id=122145831506983291_4544288782486150"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Towne Crier MB",
+        "id": "29630812806552092",
+        "at": "2026-12-11T14:25:57Z",
+        "comment_url": "https://www.facebook.com/reel/1020933344418758/?comment_id=122145831506983291_1014564924572483"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Stevie Harshberger",
+        "id": "40977023365229233",
+        "at": "2026-12-11T16:48:54Z",
+        "comment_url": "https://www.facebook.com/reel/1020933344418758/?comment_id=122145831506983291_1003509262833214"
+      },
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Ben Kurth",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Kelly Kurth",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Sam Kurth",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karla Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karen Olson",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-12-12T03:29:05Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
       }
     ]
   }
