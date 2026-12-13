@@ -4215,6 +4215,22 @@
         "at": "2026-12-13T03:48:29Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-12, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-12-13T03:48:29Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-12, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-12-13T03:48:29Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-12, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
       }
     ]
   }
