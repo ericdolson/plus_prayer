@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-12T03:29:05Z",
+  "last_aggregated_at": "2026-12-13T03:48:29Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -315,7 +315,12 @@
     "youtube:3TZ-Si0HhdA": 3,
     "instagram:18151864831530805": 2,
     "facebook:1033072079891934_122145831506983291": 6,
-    "youtube:8LLlmcAFqKc": 3
+    "youtube:8LLlmcAFqKc": 3,
+    "facebook:1522967560901511_122109169167569131": 1,
+    "youtube:a5ROLQLEjXA": 1,
+    "instagram:17898409980437314": 2,
+    "facebook:1033072079891934_122145921578983291": 3,
+    "youtube:da3qHws2ZIk": 4
   },
   "pending": {
     "7": [],
@@ -4114,6 +4119,30 @@
         "at": "2026-12-12T03:29:05Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-11 — same manual names as List 93, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      }
+    ],
+    "97": [
+      {
+        "platform": "youtube",
+        "handle": "@aliceamelia9436",
+        "id": "UCqMBVCun99knvaZ64z_1GgQ",
+        "at": "2026-12-12T06:32:09Z",
+        "comment_url": "https://www.youtube.com/watch?v=da3qHws2ZIk&lc=UgwsD2ihzSSSpfLdUct4AaABAg"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-12T07:02:30Z",
+        "comment_url": "https://www.youtube.com/watch?v=da3qHws2ZIk&lc=UgylFAKdqepCsufc8p54AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Heba Magdy Mahfouz",
+        "id": "40298130043165927",
+        "at": "2026-12-12T08:37:18Z",
+        "comment_url": "https://www.facebook.com/reel/1209732904898907/?comment_id=122145921578983291_2663922804073138",
+        "note": "Comment text was \"Pray\" (no 🙏 emoji); added under the lenient small-pool rule."
       }
     ]
   }
