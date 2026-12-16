@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-13T03:48:29Z",
+  "last_aggregated_at": "2026-12-16T03:55:59Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -320,7 +320,90 @@
     "youtube:a5ROLQLEjXA": 1,
     "instagram:17898409980437314": 2,
     "facebook:1033072079891934_122145921578983291": 3,
-    "youtube:da3qHws2ZIk": 4
+    "youtube:da3qHws2ZIk": 5,
+    "youtube:gVyoGl_98PU": 3,
+    "instagram:18119784575025778": 2,
+    "facebook:1033072079891934_122146024286983291": 2,
+    "facebook:1033072079891934_932932399521160": 0,
+    "threads:17946062853405644": 0,
+    "threads:17961511467081921": 0,
+    "threads:18129673526293593": 0,
+    "threads:18135958891779698": 0,
+    "threads:18100641677394658": 0,
+    "threads:18167662570500352": 0,
+    "threads:18122375239781327": 0,
+    "threads:18141019111711460": 0,
+    "threads:18093070739703510": 0,
+    "threads:18131491048857960": 0,
+    "threads:18170887681468776": 0,
+    "threads:18109609265326138": 0,
+    "threads:17942291388407897": 0,
+    "threads:18141405811647748": 0,
+    "threads:18134830429823227": 0,
+    "threads:17992093563149987": 0,
+    "threads:18192693820410921": 0,
+    "threads:17916380028489374": 0,
+    "threads:18120805196083861": 0,
+    "threads:18505347121100621": 0,
+    "threads:18106095413337140": 0,
+    "threads:18123315239067484": 0,
+    "threads:17923501686467808": 0,
+    "threads:17897228652614577": 0,
+    "threads:18120767111006039": 0,
+    "threads:18102601547414488": 0,
+    "threads:18135969380505389": 0,
+    "threads:18003384641810107": 0,
+    "threads:18108731635958925": 0,
+    "threads:18145124917588595": 0,
+    "threads:18117720806093052": 0,
+    "threads:18131724373832548": 0,
+    "threads:18133688107766640": 0,
+    "threads:18116998471826382": 0,
+    "threads:18036609689852696": 0,
+    "threads:17894315613439832": 0,
+    "threads:17897025396609136": 0,
+    "threads:18373625227210847": 0,
+    "threads:18116103758323015": 0,
+    "threads:18097705427393500": 0,
+    "threads:18098882966081150": 0,
+    "threads:17890515939455816": 0,
+    "threads:17876882328574029": 0,
+    "threads:18114877835606330": 0,
+    "threads:17911926216551002": 0,
+    "threads:18155445685465678": 0,
+    "threads:18096815609400748": 0,
+    "threads:18134739667638489": 0,
+    "threads:18075876326439215": 0,
+    "threads:18455004691186320": 0,
+    "threads:18238959448315275": 0,
+    "threads:18434388259179780": 0,
+    "threads:17875701945629824": 0,
+    "threads:18140608891556567": 0,
+    "threads:18114816860515590": 0,
+    "threads:18111066314105985": 0,
+    "threads:18103283297189706": 0,
+    "threads:17902679256537118": 0,
+    "threads:17904266841537627": 0,
+    "threads:18084923915675276": 0,
+    "threads:18008673047959943": 0,
+    "threads:17897244735571793": 0,
+    "threads:18229519927320930": 0,
+    "threads:18107596874175651": 0,
+    "threads:17913090861439752": 0,
+    "threads:17953451982199790": 0,
+    "threads:18131153671722329": 0,
+    "threads:18022904966887659": 0,
+    "threads:18421799440197478": 0,
+    "threads:18074115815344976": 0,
+    "threads:17891549520399289": 0,
+    "threads:18101098118351036": 0,
+    "threads:17952667896213328": 0,
+    "threads:18178647871416575": 0,
+    "threads:18276958999291473": 0,
+    "threads:17912661147244277": 0,
+    "threads:18060136790735596": 0,
+    "threads:18079788479290710": 0,
+    "threads:18101651048130882": 0
   },
   "pending": {
     "7": [],
@@ -4231,6 +4314,119 @@
         "at": "2026-12-13T03:48:29Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-12, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      }
+    ],
+    "98": [
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-13T07:13:42Z",
+        "comment_url": "https://www.youtube.com/watch?v=gVyoGl_98PU&lc=Ugyuaehsnzhu10iLnVl4AaABAg"
+      },
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      },
+      {
+        "platform": "manual",
+        "handle": "Jared Walsh",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Nathan Baker",
+        "id": null,
+        "at": "2026-12-16T03:55:59Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2026-12-15, not sourced from a social 🙏 comment."
       }
     ]
   }
