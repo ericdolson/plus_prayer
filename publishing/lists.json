@@ -19,23 +19,33 @@
         "platforms": {
           "youtube": {
             "post_id": "6b221dc5711d67570b27e9f2",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "O3w8AmWcSlQ",
+            "platform_post_url": "https://www.youtube.com/watch?v=O3w8AmWcSlQ"
           },
           "facebook": {
             "post_id": "6b221dc8711d67570b27e9fe",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "2402134836994941",
+            "platform_post_url": "https://www.facebook.com/watch/?v=2402134836994941"
           },
           "instagram": {
             "post_id": "6b221dcc98095f5787390cf6",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18119189183155094",
+            "platform_post_url": "https://www.instagram.com/reel/Dg_1JqvTIJS/"
           },
           "threads": {
             "post_id": "6b221dcf43585b88036788a2",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18022063310969951",
+            "platform_post_url": "https://www.threads.com/@plusprayer/post/Dg_1QB_Af7j"
           },
           "tiktok": {
             "post_id": "6b221dd1711d67570b27ea25",
-            "status": "scheduled"
+            "status": "unconfirmed",
+            "platform_publish_handle": "v_pub_url~v2-1.7719765947254491150",
+            "note": "log success 05:15:52Z (handle only); confirm via analytics on next harvest"
           }
         }
       }
