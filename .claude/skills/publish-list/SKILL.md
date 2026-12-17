@@ -4,9 +4,12 @@ description: >-
   Publish or schedule a +Prayer daily prayer list across all five social
   platforms (YouTube, Facebook, Instagram, Threads, TikTok) via the Zernio MCP,
   record the result, then auto-run finalize-comments on a timer once the posts
-  go live and add the list to the Framer website and publish it. Use when the user says "publish list N", "post list N", "schedule
-  list N", "publish list N at 9am", "publish list N in 5 minutes", or "publish
-  list N now".
+  go live and add the list to the Framer website and publish it. A list scheduled
+  hours ahead ("at 7am") stops after scheduling; its follow-up runs in the next
+  session ("finish list N", or automatically at the start of harvest-comments).
+  Use when the user says "publish list N", "post list N", "schedule list N",
+  "publish list N at 9am", "publish list N in 5 minutes", "publish list N now",
+  or "finish list N".
 ---
 
 # Publish a +Prayer list
@@ -14,6 +17,16 @@ description: >-
 Publishes list **N** to all five platforms with the Zernio MCP, records the result
 in `publishing/lists.json`, and then finalizes the comments by itself — a background
 timer wakes Claude a few minutes later to run `finalize-comments` for list N.
+
+**Two modes, chosen by the target time** (since 2026-12-17):
+- **Soon** (target within ~20 min — the 2-min default, "in 5 minutes", "now"): the
+  whole run, including the auto-finalize wake cycle below.
+- **Scheduled ahead** (target more than ~20 min out — the normal case now: Eric
+  records the evening before and schedules for **7:00am Mountain**): schedule, record,
+  commit, and STOP. No timer — a session can't wait hours. The go-live work (sweep,
+  links, finalize-comments, website, archive) is the **Follow-up** section below and
+  runs in the next session: `harvest-comments` does it first thing, or Eric says
+  "finish list N".
 
 ## Read these for exact copy (do not paraphrase)
 - `publishing/CLAUDE.md` — brand voice, count-line rules, and all the platform
@@ -23,14 +36,16 @@ timer wakes Claude a few minutes later to run `finalize-comments` for list N.
 ## Inputs
 - **N** — list number (required).
 - **Timing** — default is **schedule ~2 minutes out** (any future instant avoids the
-  Threads 409; 2 min also keeps YouTube from firing well ahead of the others — see
-  the YouTube gotcha):
+  Threads 409, and all five platforms honor `scheduled_for`, YouTube included):
   - no time given / "in a couple minutes" → `scheduled_for` = now + 2 min.
   - "at [time] [tz]" → convert to the exact UTC instant, DST-aware (9am Mountain in
-    July = 15:00Z; in January = 16:00Z).
+    July = 15:00Z; in January = 16:00Z). A bare time means **US Mountain** and the
+    **next** occurrence of it (7am asked at 11pm is tomorrow 7am). The standing
+    target is **7:00am Mountain** = 14:00Z in winter (MST), 13:00Z in summer (MDT).
   - "now" / "immediately" → `publish_now: true` (see Threads gotcha).
 
-  **The 2-minute lead has no slack — protect it:**
+  **The 2-minute lead has no slack — protect it** (a scheduled-ahead target has all
+  the slack it needs; only check it is still in the future):
   - Compute the target **in step 4, right before the first create call** — NOT at the
     top of the run. Building captions burns 30–60s of a 5-min budget and all of a
     2-min one.
@@ -109,8 +124,15 @@ timer wakes Claude a few minutes later to run `finalize-comments` for list N.
    (the scheduled/publish day **in US Mountain time**, `America/Denver`, YYYY-MM-DD —
    NOT the UTC day: an evening publish is already tomorrow in UTC, and `date` drives
    the website's sort and wax colour), and `platforms` with each Zernio `_id` as
-   `post_id` + status. Commit `lists.json`.
-7. Arm the auto-finalize timer, then STOP:
+   `post_id` + status. Commit `lists.json`. For a scheduled-ahead list, remind Eric
+   that `date` sets the wax colour: the list he seals tonight takes **tomorrow's**
+   weekday wax.
+7. **Scheduled ahead → STOP here.** Tell Eric in one line: all five scheduled for
+   <local time> (<UTC>), and the comments, website and archive run in his next session
+   (first step of `harvest-comments`, or "finish list N"). Leave the publish media on
+   disk — the follow-up's archive step deletes it. Do not arm a timer. End the turn.
+
+   **Soon → arm the auto-finalize timer, then STOP:**
    - Launch `sleep 300` with Bash `run_in_background: true`. It is a bare timer —
      do NOT try to check post status from the shell (Zernio is MCP-only, there is no
      API key in the environment).
@@ -119,6 +141,33 @@ timer wakes Claude a few minutes later to run `finalize-comments` for list N.
      Instagram), so publishing owes no manual step.
    - End the turn. Do NOT print a post-publish checklist — `finalize-comments`
      produces the only list of things left to do by hand.
+
+## Follow-up for a scheduled-ahead list ("finish list N")
+
+Run once, any time after the target has passed — normally at the start of the next
+evening session. It is the wake cycle below done in a single pass, because by then
+every platform has long since landed:
+
+1. Read `lists["N"].published`. If `scheduled_for` is still in the future, say so and
+   stop. If youtube, facebook and instagram already have a `mechanic_id` in
+   `lists["N"].published.comments` and `publishing/videos/publish/N.mp4` is gone
+   (archived), the follow-up already ran — say so and stop.
+2. Do wake-cycle steps 1–3 below once (sweep all five, record links, resolve any
+   `failed`, invoke `finalize-comments N`). TikTok will often already be confirmable
+   from analytics at this point — the ~day sync lag has mostly elapsed — so check it
+   and record the numeric id if it's there; otherwise leave it `unconfirmed` for the
+   next harvest.
+3. A `failed` platform found here gets the same one retry ("Handling a failed
+   platform"), but hours late — say so plainly in the report; the list has been live
+   without it all day.
+4. Then wake-cycle steps 5 and 6: `update-website N`, then `archive_media.sh N`.
+5. Report as the wake cycle does: what is live on all five, the website line, the
+   archive line, then finalize-comments' manual checklist.
+
+Nothing in this section is time-critical except that the list's mechanic comment
+isn't up until it runs — that is the accepted cost of not having a morning job.
+The planned fix is a cloud scheduled agent that runs this at ~7:10am (needs a
+Zernio API key in the cloud; see the memory note "Publish follow-up automation").
 
 ## Auto-finalize wake cycle
 
@@ -177,9 +226,9 @@ The background timer's exit re-invokes you. On each wake, for list N:
 | 3    | `sleep 240`  | ~+12 min    |
 | 4    | `sleep 480`  | ~+20 min    |
 
-Normally wake 1 finds all three live and the cycle ends in one pass: against a
-~2-minute publish lead, YouTube is live ~1.5 min after the create call, Facebook
-~3 min, Instagram ~4–5 min. The later wakes exist for a slow Instagram transcode.
+Normally wake 1 finds all three live and the cycle ends in one pass: YouTube goes
+public within a minute of the target, Facebook ~+1 min, Instagram ~+2–3 min. The
+later wakes exist for a slow Instagram transcode.
 
 **After wake 4, stop.** Report any platform still not `published` with its post id
 and current status. Do not arm a fifth timer — at +20 min it is a real failure, not
@@ -297,16 +346,23 @@ already marked `published`, so `posts_retry` refuses it ("Only works on posts wi
 
 ## Gotchas (verified over Lists 1–7)
 - **Scheduling:** always `posts_create_post` + `scheduled_for` (stored verbatim, and
-  honored at fire time by FB/IG/Threads/TikTok — but NOT by YouTube, see below).
+  honored at fire time by all five platforms).
   NEVER `posts_create` + `schedule_minutes` — it has a timezone bug that fires posts
   ~hours early (shipped List 1 ~3h early).
-- **YouTube ignores `scheduled_for`** (measured across Lists 21–29): it publishes
-  ~1–2 min after the CREATE call regardless of the target, so the whole lead time
-  becomes "early." List 28 was created ~15:47 for a 15:55 target and went live at
-  15:47:42 (7.3 min early); List 29 was created 22:22:26 for 22:28 and went live at
-  22:24:08. The other four fire *after* the instant: FB ≈ +1 min, TikTok ≈ +1 min,
-  IG ≈ +2 min, Threads ≈ +3–5 min. A short lead is what keeps all five within about a
-  minute of each other; don't schedule far out expecting YouTube to wait.
+- **YouTube honors `scheduled_for` — it does NOT go live early** (corrected
+  2026-12-17). Zernio uploads the video up to ~15 min ahead as **private** with
+  YouTube's own `publishAt`, and YouTube makes it public at the scheduled second; the
+  YouTube app shows it with a "Scheduled" badge meanwhile. YouTube's own
+  `publishedAt` (from `analytics_get_analytics`) landed within −0.2 to +0.9 min of
+  the target on all 40 of Lists 59–98. The old note here ("ignores `scheduled_for`,
+  publishes ~1–2 min after the create call", from Lists 21–29) read Zernio's
+  upload-finished time as the go-live time — Zernio marks a YouTube entry
+  `published` once the upload finishes. So scheduling hours ahead is safe. Two
+  consequences: a YouTube entry can read `published` before the target while the
+  video is still private, so don't treat that as live (comment on it only after
+  the target); and deleting the Zernio post after the upload leaves the scheduled
+  video on YouTube — cancel it in YouTube Studio too. The other four fire just
+  after the instant: FB ≈ +1 min, TikTok ≈ +1 min, IG ≈ +2 min, Threads ≈ +3–5 min.
 - **Threads 409:** on an immediate publish Threads usually returns `[409]` but posts
   anyway a few minutes later (async). Do NOT retry — that made a duplicate on List 4.
   Wait, then check `logs_list_logs platform=threads` for a `post.published` success

@@ -2288,3 +2288,25 @@ pending a look on device; the line under Me shows only with no open
 intention on Me, after any prayer; Not now discards typed person text;
 corner actions cap at xxxLarge with the large content viewer; placeholders
 in `inkFaint`. Copy: "Back", "Dismiss" (VoiceOver, the ×).
+
+### Decision: Lists are recorded the evening before and scheduled for 7:00am Mountain
+**Timestamp:** 2026-12-17 (CORRECTS the YouTube finding in "Default publish lead time cut from ~5 min to ~2 min", 2026-07-31)
+Eric can reliably work on the list only in the late evening, which forced
+publishes toward midnight and cost missed days. From List 99 on, the list is
+recorded and sealed the evening before (with the next day's weekday wax) and
+scheduled for 7:00am Mountain (14:00Z MST / 13:00Z MDT). Consistency over
+recency: a 🙏 left after that evening's harvest is carried on the following list.
+- **Why 7am:** views showed no publish-time effect across Lists 48–96 (Facebook
+  ~250 at every hour; its ~5k breakouts landed from 12:27pm to 11:38pm; Instagram
+  and YouTube spikes random), so the time is chosen for people: a full US day of
+  prayer before the evening harvest (~13 h vs ~8 h for noon), morning prayer
+  habits, and afternoon/evening for Europe and the Middle East.
+- **YouTube correction:** the 2026-07-31 finding that YouTube ignores
+  `scheduled_for` was wrong. Zernio uploads ahead as private with YouTube's
+  `publishAt`; YouTube's own `publishedAt` was within a minute of the target on
+  all 40 of Lists 59–98. The earlier measurement read Zernio's upload-finished
+  time as the go-live time.
+- **Follow-up:** the comment close-out/seeding, website and archive run in the
+  next evening session (first step of harvest-comments) until a cloud scheduled
+  agent with a Zernio API key can run them at ~7:10am. Accepted cost: the new
+  list has no mechanic comment until that evening.

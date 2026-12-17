@@ -17,6 +17,13 @@ list **N** in `publishing/participants.json`.
 - `publishing/CLAUDE.md` — "Comment aggregation pipeline" section.
 
 ## Steps
+0. **Finish any scheduled-ahead list first.** Lists are now scheduled the evening
+   before for 7:00am Mountain, so the list that went live this morning usually still
+   owes its follow-up (comments, website, archive). For each list in `lists.json`
+   whose `published.scheduled_for` is in the past and whose youtube/facebook/instagram
+   lack a `mechanic_id` in `published.comments`, run publish-list's **"Follow-up for
+   a scheduled-ahead list"** for it before harvesting. Its finalize-comments
+   checklist goes in this run's report. (Normally that's list N‑1.)
 1. Read `publishing/participants.json`: `last_aggregated_at` (watermark),
    `brand_accounts`, `pending`, and `post_counts` (a map of
    `"<platform>:<postId>"` → the commentCount last seen for that post; absent or

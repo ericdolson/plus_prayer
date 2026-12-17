@@ -141,24 +141,30 @@ platforms scheduled correctly this way.
    and `status` — confirm `scheduledFor` equals the intended UTC and status is
    `scheduled` (spot-check with `posts_get` if unsure).
 
-**When each platform actually fires (measured across Lists 21–29, `logs_list_logs`
-`post.published` timestamps vs. `scheduled_for`):**
+**When each platform actually fires (Lists 21–29 from `logs_list_logs`
+`post.published` timestamps vs. `scheduled_for`; YouTube re-measured on Lists 59–98
+from YouTube's own `publishedAt` in analytics):**
 
 | platform  | actual publish time vs. target |
 |-----------|--------------------------------|
-| YouTube   | **ignores the target** — ~1–2 min after the CREATE call |
+| YouTube   | −0.2 to +0.9 min (goes public at the target) |
 | Facebook  | +0.8 to +1.4 min |
 | TikTok    | +0.9 to +3.9 min |
 | Instagram | +2.0 to +3.2 min |
 | Threads   | +2.6 to +5.0 min |
 
-**YouTube does not wait for `scheduledFor`.** It publishes shortly after creation
-every time — List 28 was created ~15:47 for a 15:55 target and went live 15:47:42
-(7.3 min early); List 29 was created 22:22:26 for 22:28 and went live 22:24:08. The
-lead time is exactly how early YouTube lands, which is the other reason the default
-lead is short: at ~2 min all five land within about a minute of each other, so the
-first-comment and pinning work isn't strung out. Never schedule a list hours ahead
-expecting YouTube to hold it — it won't.
+**YouTube waits for `scheduledFor` (corrected 2026-12-17).** Zernio uploads the
+video up to ~15 min early as **private** with YouTube's own `publishAt`, and YouTube
+releases it at the scheduled second (the YouTube app shows a "Scheduled" badge until
+then). On all 40 of Lists 59–98, YouTube's `publishedAt` was within a minute of the
+target. The earlier note here said YouTube "ignores the target" and went live ~1–2
+min after the create call (Lists 28–29); that was Zernio's upload-finished time, which
+is when Zernio marks a YouTube entry `published`, not when the video went public. So
+lists can be scheduled hours ahead — since 2026-12-17 they are recorded the evening
+before and scheduled for **7:00am Mountain** (see publish-list's "Scheduled ahead"
+mode). Two cautions: a YouTube entry reading `published` before the target is still
+private, and deleting the Zernio post after the upload leaves the scheduled video on
+YouTube (cancel it in Studio as well).
 
 The +1 to +5 min lags on the other four are queue pickup plus per-platform video
 processing, not lead-time-dependent. They're normal; a post sitting in `publishing`
