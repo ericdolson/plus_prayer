@@ -20,23 +20,34 @@
         "platforms": {
           "youtube": {
             "post_id": "6b23889d0d483499fc872e49",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "cvulZZrF11s",
+            "platform_post_url": "https://www.youtube.com/watch?v=cvulZZrF11s"
           },
           "facebook": {
             "post_id": "6b2388a05444dc0997bee146",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "1380609577408348",
+            "platform_post_url": "https://www.facebook.com/watch/?v=1380609577408348"
           },
           "instagram": {
             "post_id": "6b2388a403ed123f22287ccb",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18150007135581856",
+            "platform_post_url": "https://www.instagram.com/reel/DhDWMDNRzBH/"
           },
           "threads": {
             "post_id": "6b2388a714643ea0a47330c0",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18404528938162166",
+            "platform_post_url": "https://www.threads.com/@plusprayer/post/DhDWVZFBcsj"
           },
           "tiktok": {
             "post_id": "6b2388aa362cf35553a4b945",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "7720272982823816479",
+            "platform_publish_handle": "v_pub_url~v2-1.7720272925265348638",
+            "platform_post_url": "https://www.tiktok.com/@plusprayer/video/7720272982823816479?utm_campaign=tt4d_open_api&utm_source=aw4smjxfftapkprm"
           }
         }
       }
