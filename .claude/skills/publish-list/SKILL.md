@@ -56,6 +56,9 @@ timer wakes Claude a few minutes later to run `finalize-comments` for list N.
     default exists to avoid.
 
 ## Steps
+- **`git pull --ff-only` before anything else** — the cloud morning follow-up
+  commits `lists.json` to `main` on GitHub. If it doesn't fast-forward, stop and
+  tell Eric.
 0. **Upload the media** (skip only if `video_url` and `thumbnail_url` are both
    already set). Do this before anything else — it takes ~1 min and must not eat
    the scheduling lead.
@@ -151,7 +154,10 @@ every platform has long since landed:
 1. Read `lists["N"].published`. If `scheduled_for` is still in the future, say so and
    stop. If youtube, facebook and instagram already have a `mechanic_id` in
    `lists["N"].published.comments` and `publishing/videos/publish/N.mp4` is gone
-   (archived), the follow-up already ran — say so and stop.
+   (archived), the follow-up already ran — say so and stop. If the `mechanic_id`s
+   are there but `N.mp4` is still on disk, the cloud follow-up
+   (`publishing/cloud-followup.md`) ran: re-run `finalize-comments N` only if the
+   cloud report flagged a comment it couldn't post, then do step 4's archive only.
 2. Do wake-cycle steps 1–3 below once (sweep all five, record links, resolve any
    `failed`, invoke `finalize-comments N`). TikTok will often already be confirmable
    from analytics at this point — the ~day sync lag has mostly elapsed — so check it
@@ -166,8 +172,9 @@ every platform has long since landed:
 
 Nothing in this section is time-critical except that the list's mechanic comment
 isn't up until it runs — that is the accepted cost of not having a morning job.
-The planned fix is a cloud scheduled agent that runs this at ~7:10am (needs a
-Zernio API key in the cloud; see the memory note "Publish follow-up automation").
+Since 2026-12-18 a cloud scheduled task runs this at 7:10am Mountain with the
+Zernio v2 connector, minus the archive — see `publishing/cloud-followup.md`. This
+section is now the evening fallback.
 
 ## Auto-finalize wake cycle
 

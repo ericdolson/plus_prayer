@@ -17,6 +17,9 @@ list **N** in `publishing/participants.json`.
 - `publishing/CLAUDE.md` — "Comment aggregation pipeline" section.
 
 ## Steps
+-1. **`git pull --ff-only` first.** The cloud morning follow-up
+   (`publishing/cloud-followup.md`, 7:10am MT) commits `lists.json` to `main` on
+   GitHub. If the pull doesn't fast-forward, stop and tell Eric.
 0. **Finish any scheduled-ahead list first.** Lists are now scheduled the evening
    before for 7:00am Mountain, so the list that went live this morning usually still
    owes its follow-up (comments, website, archive). For each list in `lists.json`
@@ -24,6 +27,11 @@ list **N** in `publishing/participants.json`.
    lack a `mechanic_id` in `published.comments`, run publish-list's **"Follow-up for
    a scheduled-ahead list"** for it before harvesting. Its finalize-comments
    checklist goes in this run's report. (Normally that's list N‑1.)
+   If the cloud follow-up already did the comments (the `mechanic_id`s are there)
+   but `publishing/videos/publish/<list>.mp4` is still on disk, only the archive is
+   owed: run `scripts/publishing/archive_media.sh <list>` (Bash, `timeout: 600000`)
+   and put its one-line result in the report. Also fill in any comment the cloud run
+   reported it couldn't post (finalize-comments is idempotent, so just run it).
 1. Read `publishing/participants.json`: `last_aggregated_at` (watermark),
    `brand_accounts`, `pending`, and `post_counts` (a map of
    `"<platform>:<postId>"` → the commentCount last seen for that post; absent or
