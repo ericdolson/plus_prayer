@@ -17,9 +17,12 @@ list **N** in `publishing/participants.json`.
 - `publishing/CLAUDE.md` — "Comment aggregation pipeline" section.
 
 ## Steps
--1. **`git pull --ff-only` first.** The cloud morning follow-up
-   (`publishing/cloud-followup.md`, 7:10am MT) commits `lists.json` to `main` on
-   GitHub. If the pull doesn't fast-forward, stop and tell Eric.
+-1. **Sync with the cloud follow-up first.** The 7:10am cloud run
+   (`publishing/cloud-followup.md`) pushes its `lists.json` commit to branch
+   `claude/sleepy-rubin` (or `main`). Run:
+   `git pull --ff-only && git fetch origin claude/sleepy-rubin && git merge --ff-only origin/claude/sleepy-rubin && git push origin main`
+   (a missing branch just means no cloud commit to merge — carry on). If either
+   merge won't fast-forward, stop and tell Eric.
 0. **Finish any scheduled-ahead list first.** Lists are now scheduled the evening
    before for 7:00am Mountain, so the list that went live this morning usually still
    owes its follow-up (comments, website, archive). For each list in `lists.json`

@@ -56,9 +56,12 @@ timer wakes Claude a few minutes later to run `finalize-comments` for list N.
     default exists to avoid.
 
 ## Steps
-- **`git pull --ff-only` before anything else** — the cloud morning follow-up
-  commits `lists.json` to `main` on GitHub. If it doesn't fast-forward, stop and
-  tell Eric.
+- **Sync with the cloud follow-up first.** The 7:10am cloud run
+   (`publishing/cloud-followup.md`) pushes its `lists.json` commit to branch
+   `claude/sleepy-rubin` (or `main`). Run:
+   `git pull --ff-only && git fetch origin claude/sleepy-rubin && git merge --ff-only origin/claude/sleepy-rubin && git push origin main`
+   (a missing branch just means no cloud commit to merge — carry on). If either
+   merge won't fast-forward, stop and tell Eric.
 0. **Upload the media** (skip only if `video_url` and `thumbnail_url` are both
    already set). Do this before anything else — it takes ~1 min and must not eat
    the scheduling lead.

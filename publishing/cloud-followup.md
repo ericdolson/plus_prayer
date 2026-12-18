@@ -82,9 +82,15 @@ id means unconfirmed — leave it `unconfirmed` for the evening harvest.
      different tool. Leave that platform's fields unwritten, put the verbatim error
      in the report, and move on — the evening session's v1 run fills it in.
 4. **Commit and push** `publishing/lists.json`:
-   `List N: cloud follow-up (record links, finalize comments)` and push to `main`.
-   If the push is rejected because `main` moved, `git pull --rebase` and push again.
-   If pushing to `main` isn't permitted, push branch `followup/list-N` and say so.
+   `List N: cloud follow-up (record links, finalize comments)`.
+   The cloud session may only push to its own branch, **`claude/sleepy-rubin`**
+   (the evening session merges it into `main`). So:
+   - **Before editing anything** (do this at the very start of the run, not here):
+     `git fetch origin claude/sleepy-rubin`; if it exists and has commits `main`
+     lacks, `git merge --ff-only origin/claude/sleepy-rubin` so you start from the
+     newest `lists.json` (a merge that won't fast-forward → stop and report).
+   - Push: try `git push origin HEAD:main` once; if refused, `git push origin
+     HEAD:claude/sleepy-rubin`. Report which one landed. Never force-push.
 5. **Website** — run update-website for N (build the payload with
    `scripts/publishing/framer_payload.py`, exec `framer_upsert_lists.js` through the
    Framer connector, `hidden` must be empty, merge to main, publish). Only after step
