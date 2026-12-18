@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-17T04:13:02Z",
+  "last_aggregated_at": "2026-12-18T05:45:41Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -404,10 +404,13 @@
     "threads:18060136790735596": 0,
     "threads:18079788479290710": 0,
     "threads:18101651048130882": 0,
-    "youtube:O3w8AmWcSlQ": 3,
+    "youtube:O3w8AmWcSlQ": 4,
     "instagram:18119189183155094": 2,
     "facebook:1033072079891934_122146311326983291": 3,
-    "threads:18022063310969951": 0
+    "threads:18022063310969951": 0,
+    "instagram:18150007135581856": 2,
+    "facebook:1033072079891934_122146495166983291": 2,
+    "youtube:cvulZZrF11s": 3
   },
   "pending": {
     "7": [],
@@ -4559,6 +4562,15 @@
         "at": "2026-12-17T04:13:02Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-16, not sourced from a social 🙏 comment."
+      }
+    ],
+    "100": [
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-17T17:52:21Z",
+        "comment_url": "https://www.youtube.com/watch?v=cvulZZrF11s&lc=Ugz4S55cgDu9aG_I4bN4AaABAg"
       }
     ]
   }
