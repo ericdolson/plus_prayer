@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-18T05:45:41Z",
+  "last_aggregated_at": "2026-12-19T04:03:28Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -410,7 +410,10 @@
     "threads:18022063310969951": 0,
     "instagram:18150007135581856": 2,
     "facebook:1033072079891934_122146495166983291": 2,
-    "youtube:cvulZZrF11s": 3
+    "youtube:cvulZZrF11s": 3,
+    "instagram:17895807087687945": 2,
+    "facebook:1033072079891934_122146656650983291": 11,
+    "youtube:yiHIyFc6UOE": 3
   },
   "pending": {
     "7": [],
@@ -4675,6 +4678,64 @@
         "at": "2026-12-18T05:45:41Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-17, not sourced from a social 🙏 comment."
+      }
+    ],
+    "101": [
+      {
+        "platform": "facebook",
+        "handle": "Melissa Gersey-Dyer",
+        "id": "29718536747742549",
+        "at": "2026-12-18T22:39:30Z",
+        "comment_url": "https://www.facebook.com/reel/1854518369128622/?comment_id=122146656650983291_1015963488255341"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Cristie Warhaftig",
+        "id": "41250766557869852",
+        "at": "2026-12-18T23:37:15Z",
+        "comment_url": "https://www.facebook.com/reel/1854518369128622/?comment_id=122146656650983291_971188365929163"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Cra Sh",
+        "id": "30420097320926501",
+        "at": "2026-12-19T00:19:25Z",
+        "comment_url": "https://www.facebook.com/reel/1854518369128622/?comment_id=122146656650983291_1682608453546459"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Stacey Gunn Thompson",
+        "id": "30770483482542341",
+        "at": "2026-12-19T00:25:53Z",
+        "comment_url": "https://www.facebook.com/reel/1854518369128622/?comment_id=122146656650983291_2233936067187155"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Mark Lloyd",
+        "id": "30660058366927253",
+        "at": "2026-12-19T00:34:37Z",
+        "comment_url": "https://www.facebook.com/reel/1854518369128622/?comment_id=122146656650983291_1736906221159246"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Kara Nichole Jones",
+        "id": "28926566093687977",
+        "at": "2026-12-19T00:55:01Z",
+        "comment_url": "https://www.facebook.com/reel/1854518369128622/?comment_id=122146656650983291_1599375972210036"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Robyn Rose",
+        "id": "29699135669749203",
+        "at": "2026-12-19T00:55:50Z",
+        "comment_url": "https://www.facebook.com/reel/1854518369128622/?comment_id=122146656650983291_1850809199191707"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-18T14:08:08Z",
+        "comment_url": "https://www.youtube.com/watch?v=yiHIyFc6UOE&lc=UgxfKZi5mQPItdn_qqB4AaABAg"
       }
     ]
   }
