@@ -130,7 +130,9 @@ timer wakes Claude a few minutes later to run `finalize-comments` for list N.
    (the scheduled/publish day **in US Mountain time**, `America/Denver`, YYYY-MM-DD —
    NOT the UTC day: an evening publish is already tomorrow in UTC, and `date` drives
    the website's sort and wax colour), and `platforms` with each Zernio `_id` as
-   `post_id` + status. Commit `lists.json`. For a scheduled-ahead list, remind Eric
+   `post_id` + status. Commit `lists.json` **and `git push origin main`** — the
+   7:10am cloud follow-up reads `lists.json` from GitHub, so an unpushed schedule
+   means it finds nothing to do. For a scheduled-ahead list, remind Eric
    that `date` sets the wax colour: the list he seals tonight takes **tomorrow's**
    weekday wax.
 7. **Scheduled ahead → STOP here.** Tell Eric in one line: all five scheduled for
