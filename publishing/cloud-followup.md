@@ -78,7 +78,7 @@ id means unconfirmed — leave it `unconfirmed` for the evening harvest.
    same `lists.json` fields. Never delete a `prayer_id`. Threads and TikTok are never
    commented on (they go on the manual checklist).
    - **If `createComment` errors on a platform** (v2's docs list Instagram top-level
-     comments as unsupported, though v1 always managed them): do NOT retry with a
+     comments as unsupported, but they worked on the first run, List 101, 2026-12-19): do NOT retry with a
      different tool. Leave that platform's fields unwritten, put the verbatim error
      in the report, and move on — the evening session's v1 run fills it in.
 4. **Commit and push** `publishing/lists.json`:
