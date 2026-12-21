@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-19T04:03:28Z",
+  "last_aggregated_at": "2026-12-21T03:54:20Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -183,7 +183,7 @@
     "youtube:ZQ1cL4g_jio": 1,
     "instagram:18638649472058605": 1,
     "facebook:1033072079891934_122138660852983291": 1,
-    "youtube:K9giPQjjI4U": 3,
+    "youtube:K9giPQjjI4U": 1,
     "instagram:18085998206507197": 1,
     "facebook:1033072079891934_122138971352983291": 1,
     "youtube:f15mW4PLjJc": 1,
@@ -413,7 +413,13 @@
     "youtube:cvulZZrF11s": 3,
     "instagram:17895807087687945": 2,
     "facebook:1033072079891934_122146656650983291": 11,
-    "youtube:yiHIyFc6UOE": 3
+    "youtube:yiHIyFc6UOE": 3,
+    "facebook:1033072079891934_122146867790983291": 2,
+    "instagram:18108199535426503": 2,
+    "youtube:YonhEiIOP3c": 3,
+    "instagram:18139811329674741": 2,
+    "facebook:1033072079891934_122146777094983291": 4,
+    "youtube:aLtCXiFByIc": 3
   },
   "pending": {
     "7": [],
@@ -4848,6 +4854,29 @@
         "at": "2026-12-19T04:03:28Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-18, not sourced from a social 🙏 comment."
+      }
+    ],
+    "103": [
+      {
+        "platform": "facebook",
+        "handle": "Tamara McKnight",
+        "id": "29718828737757771",
+        "at": "2026-12-19T22:03:33Z",
+        "comment_url": "https://www.facebook.com/reel/1878141726559735/?comment_id=122146777094983291_1848543093046333"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Heba Magdy Mahfouz",
+        "id": "40298130043165927",
+        "at": "2026-12-20T19:51:58Z",
+        "comment_url": "https://www.facebook.com/reel/1878141726559735/?comment_id=122146777094983291_1820365929077231"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-19T14:23:00Z",
+        "comment_url": "https://www.youtube.com/watch?v=aLtCXiFByIc&lc=Ugxt_BqV_LkPvwmbTHt4AaABAg"
       }
     ]
   }
