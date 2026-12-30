@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-24T17:30:59Z",
+  "last_aggregated_at": "2026-12-30T18:47:30Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -428,7 +428,10 @@
     "youtube:jHMBBU7aCT4": 3,
     "instagram:18064460906655761": 2,
     "facebook:1033072079891934_122147162906983291": 2,
-    "youtube:2CK4Jdaz7Gc": 3
+    "youtube:2CK4Jdaz7Gc": 3,
+    "instagram:18108669908543903": 2,
+    "facebook:1033072079891934_122147385878983291": 3,
+    "youtube:jebf2jA1ey8": 3
   },
   "pending": {
     "7": [],
@@ -5305,6 +5308,22 @@
         "at": "2026-12-24T17:30:59Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-24, not sourced from a social 🙏 comment."
+      }
+    ],
+    "107": [
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-24T18:09:16Z",
+        "comment_url": "https://www.youtube.com/watch?v=jebf2jA1ey8&lc=UgxB7UvZpB3AAH-ivEt4AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Leanne Rittersbach",
+        "id": "40881294708184309",
+        "at": "2026-12-24T20:03:27Z",
+        "comment_url": "https://www.facebook.com/reel/1183830977374963/?comment_id=122147385878983291_2634603190345479"
       }
     ]
   }
