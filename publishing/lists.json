@@ -8,11 +8,38 @@
   },
   "lists": {
     "109": {
-      "soul_count": 0,
+      "soul_count": 4583,
       "intention_count": 0,
-      "notes": null,
-      "video_url": "",
-      "thumbnail_url": ""
+      "notes": "Contains 14 who prayed and 4569 missing children",
+      "video_url": "https://firebasestorage.googleapis.com/v0/b/plusprayer.firebasestorage.app/o/publishing_videos%2F109.mp4?alt=media&token=4bb8a103-8e1a-433c-8e1a-1a572f854aca",
+      "thumbnail_url": "https://firebasestorage.googleapis.com/v0/b/plusprayer.firebasestorage.app/o/publishing_videos%2F109_thumbnail.png?alt=media&token=4028bd84-cb0f-4d2a-a7e8-3d6422dd6518",
+      "date": "2027-01-01",
+      "published": {
+        "scheduled_for": "2027-01-01T21:29:00Z",
+        "date": "2027-01-01",
+        "platforms": {
+          "youtube": {
+            "post_id": "6b381a1fdb11f712c33b3e49",
+            "status": "scheduled"
+          },
+          "facebook": {
+            "post_id": "6b381a21ad9e31b7172f5a46",
+            "status": "scheduled"
+          },
+          "instagram": {
+            "post_id": "6b381a234eb2061c905ba1f6",
+            "status": "scheduled"
+          },
+          "threads": {
+            "post_id": "6b381a2456f64e6740b73d5a",
+            "status": "scheduled"
+          },
+          "tiktok": {
+            "post_id": "6b381a26ae3c867abaa445c1",
+            "status": "scheduled"
+          }
+        }
+      }
     },
     "108": {
       "soul_count": 4583,
