@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2026-12-31T18:47:46Z",
+  "last_aggregated_at": "2027-01-01T19:20:44Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -434,7 +434,10 @@
     "youtube:jebf2jA1ey8": 3,
     "instagram:18245016532317476": 2,
     "facebook:1033072079891934_122147998526983291": 2,
-    "youtube:QQQjmH_k5HI": 5
+    "youtube:QQQjmH_k5HI": 5,
+    "instagram:18010300257033669": 2,
+    "facebook:1033072079891934_122148098396983291": 3,
+    "youtube:ZgGB3XLlR34": 3
   },
   "pending": {
     "7": [],
@@ -5536,6 +5539,118 @@
         "at": "2026-12-31T18:47:46Z",
         "comment_url": null,
         "note": "Added directly by Eric 2026-12-31, not sourced from a social 🙏 comment."
+      }
+    ],
+    "109": [
+      {
+        "platform": "facebook",
+        "handle": "Cristie Warhaftig",
+        "id": "41250766557869852",
+        "at": "2027-01-01T01:57:54+0000",
+        "comment_url": "https://www.facebook.com/reel/3026813091050494/?comment_id=122148098396983291_1889962815356060"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2026-12-31T20:21:39Z",
+        "comment_url": "https://www.youtube.com/watch?v=ZgGB3XLlR34&lc=UgwGp7l6YceCnTmcCtV4AaABAg"
+      },
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karen Olson",
+        "id": null,
+        "at": "2027-01-01T19:20:44Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
       }
     ]
   }
