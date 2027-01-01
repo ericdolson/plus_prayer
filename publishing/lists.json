@@ -20,23 +20,64 @@
         "platforms": {
           "youtube": {
             "post_id": "6b381a1fdb11f712c33b3e49",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "B0WVtg8h-O4",
+            "platform_post_url": "https://www.youtube.com/watch?v=B0WVtg8h-O4",
+            "published_at": "2027-01-01T21:29:00.000Z"
           },
           "facebook": {
             "post_id": "6b381a21ad9e31b7172f5a46",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "956701290770262",
+            "platform_post_url": "https://www.facebook.com/watch/?v=956701290770262",
+            "published_at": "2027-01-01T21:29:57.472Z"
           },
           "instagram": {
             "post_id": "6b381a234eb2061c905ba1f6",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18024678425971197",
+            "platform_post_url": "https://www.instagram.com/reel/DhqxV7nKGTs/",
+            "published_at": "2027-01-01T21:30:53.420Z"
           },
           "threads": {
             "post_id": "6b381a2456f64e6740b73d5a",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "18361962148283434",
+            "platform_post_url": "https://www.threads.com/@plusprayer/post/DhqxZhgBuUx",
+            "published_at": "2027-01-01T21:30:56.580Z"
           },
           "tiktok": {
             "post_id": "6b381a26ae3c867abaa445c1",
-            "status": "scheduled"
+            "status": "published",
+            "platform_post_id": "7725954562598784286",
+            "platform_post_url": "https://www.tiktok.com/@plusprayer/video/7725954562598784286",
+            "published_at": "2027-01-01T21:29:53.573Z"
+          }
+        },
+        "comments": {
+          "youtube": {
+            "mechanic_id": "UgzcufKEWnLka3tBr4R4AaABAg",
+            "mechanic_at": "2027-01-01T21:33:16Z",
+            "closeout": "pending",
+            "retired_id": null,
+            "prayer_id": "UgyAIGlnRJv07o--Tt14AaABAg",
+            "prayer_at": "2027-01-01T21:33:16Z"
+          },
+          "facebook": {
+            "mechanic_id": "122148198584983291_3560979984073231",
+            "mechanic_at": "2027-01-01T21:33:16Z",
+            "closeout": "pending",
+            "retired_id": null,
+            "prayer_id": "122148198584983291_1157305330475736",
+            "prayer_at": "2027-01-01T21:33:16Z"
+          },
+          "instagram": {
+            "mechanic_id": "18103959089661725",
+            "mechanic_at": "2027-01-01T21:33:16Z",
+            "closeout": "pending",
+            "retired_id": null,
+            "prayer_id": "17974732227226937",
+            "prayer_at": "2027-01-01T21:33:16Z"
           }
         }
       }
@@ -82,24 +123,24 @@
           "youtube": {
             "mechanic_id": "UgzQBl8bfupCfRkmwRl4AaABAg",
             "mechanic_at": "2026-12-31T20:33:37Z",
-            "closeout": "pending",
-            "retired_id": null,
+            "closeout": "done",
+            "retired_id": "UgyUnIgEns9i1ago9eB4AaABAg",
             "prayer_id": "Ugyby4VGbyCmc3jWaZp4AaABAg",
             "prayer_at": "2026-12-31T20:33:37Z"
           },
           "facebook": {
             "mechanic_id": "122148098396983291_1174048102285378",
             "mechanic_at": "2026-12-31T20:33:37Z",
-            "closeout": "pending",
-            "retired_id": null,
+            "closeout": "done",
+            "retired_id": "122148098396983291_3097028040637299",
             "prayer_id": "122148098396983291_1524552219776296",
             "prayer_at": "2026-12-31T20:33:37Z"
           },
           "instagram": {
             "mechanic_id": "18140819230736049",
             "mechanic_at": "2026-12-31T20:33:37Z",
-            "closeout": "pending",
-            "retired_id": null,
+            "closeout": "done",
+            "retired_id": "18034243676699337",
             "prayer_id": "18102761333665470",
             "prayer_at": "2026-12-31T20:33:37Z"
           }
