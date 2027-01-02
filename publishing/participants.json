@@ -1,5 +1,5 @@
 {
-  "last_aggregated_at": "2027-01-01T19:20:44Z",
+  "last_aggregated_at": "2027-01-02T19:33:29Z",
   "brand_accounts": {
     "youtube": [
       "UCwVcRTUGUg_C3eQbA93wk3g",
@@ -437,7 +437,10 @@
     "youtube:QQQjmH_k5HI": 5,
     "instagram:18010300257033669": 2,
     "facebook:1033072079891934_122148098396983291": 3,
-    "youtube:ZgGB3XLlR34": 3
+    "youtube:ZgGB3XLlR34": 3,
+    "instagram:18024678425971197": 2,
+    "facebook:1033072079891934_122148198584983291": 33,
+    "youtube:B0WVtg8h-O4": 3
   },
   "pending": {
     "7": [],
@@ -5651,6 +5654,328 @@
         "at": "2027-01-01T19:20:44Z",
         "comment_url": null,
         "note": "Added directly by Eric 2027-01-01, not sourced from a social 🙏 comment."
+      }
+    ],
+    "110": [
+      {
+        "platform": "facebook",
+        "handle": "Kandi Zarba",
+        "id": "29884608554513509",
+        "at": "2027-01-01T23:52:40+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1233857349097810"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Heba Magdy Mahfouz",
+        "id": "40298130043165927",
+        "at": "2027-01-02T02:45:22+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1895894461619650",
+        "note": "GIF-only comment on List 109; counted per Eric 2027-01-02 (all comments and GIFs on this post are prayer-based)."
+      },
+      {
+        "platform": "youtube",
+        "handle": "@SebastianT-Astro",
+        "id": "UCpXQ0YEFRr9znhn-XQYV3Cw",
+        "at": "2027-01-02T11:12:22Z",
+        "comment_url": "https://www.youtube.com/watch?v=B0WVtg8h-O4&lc=Ugy_R-nugzfN8DU9FEd4AaABAg"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Sue Chambers",
+        "id": "30126251670393271",
+        "at": "2027-01-02T14:40:46+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1501987431499355"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Joana Marie Herada",
+        "id": "41891839730429155",
+        "at": "2027-01-02T14:50:42+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1884838869383995"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Chelsey Hastings",
+        "id": "29796166746666674",
+        "at": "2027-01-02T14:53:18+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1941406533954105"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Corazón Valiente",
+        "id": "27575570648806524",
+        "at": "2027-01-02T15:41:48+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1223766483418138"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Dawn Marie",
+        "id": "30059256610362723",
+        "at": "2027-01-02T15:56:20+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_977608445306612"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Heather Walker Skanse",
+        "id": "30983815844541021",
+        "at": "2027-01-02T15:57:56+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1933920331111126"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Heather Huber",
+        "id": "29006760692336095",
+        "at": "2027-01-02T16:01:07+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1547872370562073"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Janeen Pipkin",
+        "id": "30597119603222382",
+        "at": "2027-01-02T16:11:38+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1180550684701610",
+        "note": "GIF-only comment on List 109; counted per Eric 2027-01-02 (all comments and GIFs on this post are prayer-based)."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Allison Winzurk",
+        "id": "41398137319799518",
+        "at": "2027-01-02T16:28:19+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1556614176395937"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Shonda Chrissonberry",
+        "id": "29672477802414019",
+        "at": "2027-01-02T16:38:10+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1895642524801051"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Rachel Betts Tuten",
+        "id": "30845653018368557",
+        "at": "2027-01-02T16:44:11+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1568932361729997"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Angela Drobnak",
+        "id": "41073075512339202",
+        "at": "2027-01-02T16:54:34+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_2285927715665062"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Clorice Stanford",
+        "id": "29247991294901765",
+        "at": "2027-01-02T16:57:34+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_2443014749860844"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Zach Sutherland",
+        "id": "29649236111399577",
+        "at": "2027-01-02T17:15:13+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_3145523189125275"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Misty Smith Quarles",
+        "id": "29636708365988715",
+        "at": "2027-01-02T17:22:50+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1841162386965439",
+        "note": "Non-🙏 comment (\"Praying\") on List 109; counted per Eric 2027-01-02 (all comments and GIFs on this post are prayer-based)."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Christina Kennedy",
+        "id": "30517072601316991",
+        "at": "2027-01-02T17:28:37+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_2094349091278504"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Quinton Scholtz",
+        "id": "29945508625084897",
+        "at": "2027-01-02T17:32:18+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1857741315466469",
+        "note": "GIF-only comment on List 109; counted per Eric 2027-01-02 (all comments and GIFs on this post are prayer-based)."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Michelle Oakes",
+        "id": "29998366619758982",
+        "at": "2027-01-02T17:38:54+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_41000370586275031",
+        "note": "GIF-only comment on List 109; counted per Eric 2027-01-02 (all comments and GIFs on this post are prayer-based)."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Kelly Shull",
+        "id": "30035944709376055",
+        "at": "2027-01-02T17:39:55+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1798042277963608"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Katie Comtois",
+        "id": "41630813619843257",
+        "at": "2027-01-02T17:42:58+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1571651251459237"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Abigail Jordan",
+        "id": "29210520375316096",
+        "at": "2027-01-02T17:56:09+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1213341137788124"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Vickey Hoffman",
+        "id": "28995335280141630",
+        "at": "2027-01-02T18:04:20+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1146173245121587"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Diane Clark",
+        "id": "29652939387696558",
+        "at": "2027-01-02T18:06:03+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1933152164370205"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Kori Gathings",
+        "id": "30392927587060118",
+        "at": "2027-01-02T18:09:19+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_30352975450999397"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Sherri Cook",
+        "id": "30320457247565644",
+        "at": "2027-01-02T18:36:11+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_2939491303085797",
+        "note": "GIF-only comment on List 109; counted per Eric 2027-01-02 (all comments and GIFs on this post are prayer-based)."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Crystal Gray",
+        "id": "29724938977174356",
+        "at": "2027-01-02T18:36:15+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1558399659466432"
+      },
+      {
+        "platform": "facebook",
+        "handle": "Lorie Funk",
+        "id": "29809143628720874",
+        "at": "2027-01-02T18:37:06+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1210930514782597",
+        "note": "Non-🙏 comment (\"👏👏👏\") on List 109; counted per Eric 2027-01-02 (all comments and GIFs on this post are prayer-based)."
+      },
+      {
+        "platform": "facebook",
+        "handle": "Sanelisiwe Dube",
+        "id": "30140293968898845",
+        "at": "2027-01-02T18:52:40+0000",
+        "comment_url": "https://www.facebook.com/reel/956701290770262/?comment_id=122148198584983291_1707575457418772"
+      },
+      {
+        "platform": "manual",
+        "handle": "Eric Olson",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mel Hill",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cadence Olson",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Allie Olson",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Eli Olson",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Mike Olson",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Julie Olson",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Cindy Olson",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Gary Olson",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
+      },
+      {
+        "platform": "manual",
+        "handle": "Diana Irving",
+        "id": "28867262856292387",
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      },
+      {
+        "platform": "manual",
+        "handle": "Steven",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment. Diana Irving exception (her Facebook comments come through empty)."
+      },
+      {
+        "platform": "manual",
+        "handle": "Karen Olson",
+        "id": null,
+        "at": "2027-01-02T19:33:52Z",
+        "comment_url": null,
+        "note": "Added directly by Eric 2027-01-02, not sourced from a social 🙏 comment."
       }
     ]
   }
